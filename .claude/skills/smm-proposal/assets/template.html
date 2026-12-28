@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kettle &amp; Crumb · Social Media Growth Proposal</title>
+<!--
+  TEMPLATE NOTES (delete in final):
+  - Every .page is exactly one A4 page. Split content across pages; never let a page overflow.
+  - Brand: change the CSS variables in :root from agency-profile.json.
+  - All content below is a SAMPLE for a FICTIONAL brand. Replace all of it. The numbers are illustrative.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#171717; --brand:#FFB700; --accent:#C89B3C; --soft:#F6F1E7; --ink:#1d1d1f; --muted:#6b6b72; --line:#e4e0d8; --good:#2a9d8f;
+    --hfont:'Fraunces', Georgia, serif; --bfont:'Inter', 'Helvetica Neue', Arial, sans-serif;
+  }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  html,body{ margin:0; padding:0; background:#888 }
+  body{ font-family:var(--bfont); color:var(--ink); font-size:10.5pt; line-height:1.5 }
+  .page{ width:210mm; height:297mm; background:#fff; margin:0 auto 8mm; position:relative; overflow:hidden; padding:20mm 18mm 22mm; page-break-after:always; break-after:page }
+  @media print{ html,body{background:#fff} .page{margin:0} }
+  .page:last-child{ page-break-after:auto; break-after:auto }
+  .foot{ position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; justify-content:space-between; font-size:8pt; color:var(--muted); border-top:1px solid var(--line); padding-top:3mm }
+  .eyebrow{ font-size:8pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:0 0 3mm }
+  h1,h2,h3{ font-family:var(--hfont); color:var(--primary); line-height:1.15; margin:0 }
+  h1{ font-size:34pt } h2{ font-size:20pt; margin-bottom:6mm; max-width:160mm } h3{ font-size:12.5pt; margin:5mm 0 2mm }
+  p{ margin:0 0 3mm } .lead{ font-size:12pt; color:#333 }
+  ul{ margin:0 0 3mm; padding-left:5mm } li{ margin-bottom:1.2mm }
+  table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 5mm }
+  th{ text-align:left; background:var(--primary); color:#fff; font-weight:600; padding:2.2mm 3mm }
+  td{ padding:2.2mm 3mm; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:nth-child(even) td{ background:#faf9f6 }
+  .src{ font-size:7.5pt; color:var(--muted) }
+  .callout{ background:var(--soft); border-left:4px solid var(--accent); padding:4mm 5mm; margin:4mm 0; border-radius:0 3mm 3mm 0 }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm } .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4mm 4.5mm; background:#fff }
+  .card h3{ margin-top:0 }
+  .stat{ font-family:var(--hfont); font-size:24pt; color:var(--accent); line-height:1 }
+  .tag{ display:inline-block; font-size:7.5pt; font-weight:700; text-transform:uppercase; letter-spacing:.08em; background:var(--accent); color:#fff; border-radius:2mm; padding:.6mm 2mm }
+  .opp{ display:grid; grid-template-columns:9mm 1fr; gap:3mm; margin-bottom:4.5mm }
+  .opp .n{ width:9mm; height:9mm; border-radius:50%; background:var(--primary); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center }
+  .opp dl{ margin:0; display:grid; grid-template-columns:26mm 1fr; gap:.8mm 3mm; font-size:9.5pt } .opp dt{ font-weight:600; color:var(--muted) } .opp dd{ margin:0 }
+  /* cover */
+  .cover{ background:var(--primary); color:#fff; padding:0 }
+  .cover .band{ position:absolute; inset:0 0 auto auto; width:70mm; height:100%; background:var(--brand) }
+  .cover .inner{ position:absolute; left:18mm; right:85mm; top:68mm }
+  .cover h1{ color:#fff; font-size:38pt } .cover .sub{ font-size:14pt; opacity:.9; margin-top:6mm }
+  .cover .meta{ position:absolute; left:18mm; bottom:22mm; font-size:9.5pt; line-height:1.7; opacity:.95 }
+  .cover .logo{ position:absolute; left:18mm; top:16mm; width:42mm } .cover .logo img{ width:100%; display:block }
+  .foot .flogo{ height:5mm; vertical-align:middle; margin-right:2mm }
+  .sample{ position:absolute; right:6mm; top:6mm; background:#fff; color:#c00; font-weight:700; font-size:8pt; padding:1mm 3mm; border-radius:2mm; z-index:2 }
+  /* tiers */
+  .tiers{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; align-items:stretch }
+  .tier{ border:1px solid var(--line); border-radius:3mm; padding:5mm 4mm; display:flex; flex-direction:column }
+  .tier.rec{ border:2px solid var(--accent); box-shadow:0 2mm 6mm rgba(200,155,60,.18); position:relative }
+  .tier.rec .tag{ position:absolute; top:-3mm; left:4mm }
+  .tier .price{ font-family:var(--hfont); font-size:20pt; color:var(--primary); margin:2mm 0 0 } .tier .per{ font-size:8.5pt; color:var(--muted); margin-bottom:3mm }
+  .tier ul{ font-size:9pt; padding-left:4mm }
+  .timeline{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .timeline .card{ border-top:4px solid var(--accent) }
+  .sign{ display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:8mm } .sign div{ border-top:1px solid var(--ink); padding-top:2mm; font-size:9pt; color:var(--muted) }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="sample">SAMPLE · FICTIONAL CLIENT</div>
+  <div class="band"></div>
+  <div class="logo"><img src="logo/logo-gold.png" alt="Dosti Digital Media"></div>
+  <div class="inner">
+    <p class="eyebrow" style="color:#E8C77A">Social media growth proposal</p>
+    <h1>Kettle &amp; Crumb</h1>
+    <p class="sub">Turning a loved neighbourhood café into the brunch spot people plan their weekends around in 90 days.</p>
+  </div>
+  <div class="meta">
+    Prepared for <b>Ananya Rao</b>, Founder<br>
+    Prepared by <b>Your Name</b>, Your Agency<br>
+    5 December 2026 · Valid until 4 January 2027
+  </div>
+</section>
+
+<!-- 2. EXECUTIVE SUMMARY -->
+<section class="page">
+  <p class="eyebrow">Executive summary</p>
+  <h2>You've built the café people love. Social is where they decide to come back.</h2>
+  <p class="lead">Your goal is to fill weekday afternoons and lift weekend brunch covers by 25% before the March menu launch. Today your Instagram gets attention but doesn't turn it into visits.</p>
+  <div class="grid3" style="margin:6mm 0">
+    <div class="card"><div class="stat">1.1%</div><p>average engagement rate across your last 12 posts, against a ~2.8% Instagram median</p></div>
+    <div class="card"><div class="stat">1 / wk</div><p>posting rate in November. Your nearest competitor posts 5 a week</p></div>
+    <div class="card"><div class="stat">0</div><p>posts with a booking or visit CTA in the last 30 days</p></div>
+  </div>
+  <h3>What we'll do</h3>
+  <ul>
+    <li><b>Reels-first content</b> on 3 pillars: the bake (process), the regulars (community), and the table (food that makes people book).</li>
+    <li><b>Weekly local ads</b> within 3 km, aimed at the weekday-afternoon slot, with a trackable "show this reel" offer.</li>
+    <li><b>Same-day replies</b> to DMs and comments, so interest becomes reservations.</li>
+  </ul>
+  <div class="callout"><b>Recommendation: the Growth plan at ₹65,000/month + GST</b>, 3-month minimum, plus ₹20,000/month ad spend paid directly to Meta. First content goes live within 10 days of kickoff.</div>
+  <div class="foot"><span>Your Agency · Proposal for Kettle &amp; Crumb</span><span>2</span></div>
+</section>
+
+<!-- 3. AUDIT & OPPORTUNITIES -->
+<section class="page">
+  <p class="eyebrow">Audit &amp; opportunities</p>
+  <h2>Your food photographs beautifully. The gap is consistency and a reason to visit.</h2>
+  <table>
+    <tr><th>Account</th><th>Followers</th><th>Posts/wk</th><th>Avg ER</th><th>Avg reel views</th></tr>
+    <tr><td><b>@kettleandcrumb</b></td><td>8,400</td><td>1.0</td><td>1.1%</td><td>1,900</td></tr>
+    <tr><td>Competitor A</td><td>12,100</td><td>5.0</td><td>3.4%</td><td>9,800</td></tr>
+    <tr><td>Competitor B</td><td>6,900</td><td>3.0</td><td>2.6%</td><td>4,200</td></tr>
+  </table>
+  <p class="src">Illustrative sample data. In a real proposal: source (e.g. public profile data via vidIQ), date pulled, and ER = (likes+comments) ÷ followers × 100, averaged over the last 12 posts.</p>
+  <div class="opp"><div class="n">1</div><div><h3 style="margin-top:0">Reels reach 4× more people than your photos, but make up 1 in 10 of your posts</h3>
+    <dl><dt>Evidence</dt><dd>3 reels averaged 1,900 views against ~450 reach for statics (Oct–Nov)</dd><dt>Why it matters</dt><dd>Most of your effort goes into the format that reaches the fewest new locals</dd><dt>Our move</dt><dd>8 reels a month built around the 7 a.m. bake and the table reveal</dd></dl></div></div>
+  <div class="opp"><div class="n">2</div><div><h3 style="margin-top:0">No post tells people when to come or what to order</h3>
+    <dl><dt>Evidence</dt><dd>0 of the last 12 captions include a visit, booking or offer CTA</dd><dt>Why it matters</dt><dd>Likes don't fill tables. Attention needs a next step</dd><dt>Our move</dt><dd>A CTA in every post, plus a monthly "weekday treat" offer tracked by code</dd></dl></div></div>
+  <div class="opp"><div class="n">3</div><div><h3 style="margin-top:0">Nobody nearby owns the "slow afternoon" moment</h3>
+    <dl><dt>Evidence</dt><dd>Competitors only post brunch and weekend content</dd><dt>Why it matters</dt><dd>It's your emptiest slot and your competitors' blind spot</dd><dt>Our move</dt><dd>A "3 pm Reset" series: work-friendly corner, filter coffee and a quiet playlist</dd></dl></div></div>
+  <div class="foot"><span>Your Agency · Proposal for Kettle &amp; Crumb</span><span>3</span></div>
+</section>
+
+<!-- 4. STRATEGY + SAMPLE CONTENT -->
+<section class="page">
+  <p class="eyebrow">Strategy</p>
+  <h2>Three content pillars, each with one job</h2>
+  <div class="grid3">
+    <div class="card"><span class="tag">40%</span><h3>The Bake</h3><p>Process and craft: dough at dawn, the lamination, the first tray out. This builds <b>trust and reach</b>.</p></div>
+    <div class="card"><span class="tag">30%</span><h3>The Regulars</h3><p>Faces, names and rituals: the 3 pm Reset crowd, staff picks. This builds <b>community and loyalty</b>.</p></div>
+    <div class="card"><span class="tag">30%</span><h3>The Table</h3><p>Hero dishes, the new menu and offers, each with a clear CTA. This drives <b>visits and bookings</b>.</p></div>
+  </div>
+  <h3>Platform roles &amp; cadence</h3>
+  <table>
+    <tr><th>Platform</th><th>Role</th><th>Cadence</th></tr>
+    <tr><td>Instagram</td><td>Main channel: discovery (Reels), conversion (Stories, DMs)</td><td>2 reels + 1 carousel a week, daily Stories</td></tr>
+    <tr><td>Google Business Profile</td><td>"Near me" searches and reviews</td><td>Weekly post and photo refresh</td></tr>
+    <tr><td>WhatsApp Channel</td><td>Regulars: new bakes and offers</td><td>2 updates a week</td></tr>
+  </table>
+  <h3>Sample content</h3>
+  <table>
+    <tr><th>Hook (on screen)</th><th>Format</th><th>Pillar</th><th>CTA</th></tr>
+    <tr><td>"4:58 a.m. The croissants don't know it's Monday."</td><td>Reel, 12 s, ASMR bake</td><td>The Bake</td><td>"Fresh till 11. Come early."</td></tr>
+    <tr><td>"Your 3 pm slump has a table here."</td><td>Reel, 15 s, slow pan</td><td>The Regulars</td><td>"Show this reel: free cookie, Mon–Thu."</td></tr>
+    <tr><td>"We tested 11 shakshukas. This one stayed."</td><td>Carousel, 6 slides</td><td>The Table</td><td>"Book the weekend: link in bio"</td></tr>
+  </table>
+  <div class="foot"><span>Your Agency · Proposal for Kettle &amp; Crumb</span><span>4</span></div>
+</section>
+
+<!-- 5. ROADMAP + KPIs -->
+<section class="page">
+  <p class="eyebrow">90-day roadmap</p>
+  <h2>Foundation, momentum, then optimise</h2>
+  <div class="timeline">
+    <div class="card"><h3>Month 1 · Foundation</h3><ul><li>Kickoff and brand-voice workshop</li><li>Half-day shoot (30+ assets)</li><li>Profile, highlights and link-in-bio fix</li><li>Tracking: offer codes and UTMs</li></ul></div>
+    <div class="card"><h3>Month 2 · Momentum</h3><ul><li>Full content calendar live</li><li>Local ads launch (3 creatives)</li><li>"3 pm Reset" series starts</li><li>First monthly report and call</li></ul></div>
+    <div class="card"><h3>Month 3 · Optimise</h3><ul><li>Double down on top 20% of formats</li><li>March menu launch campaign</li><li>Quarterly review and Q2 plan</li></ul></div>
+  </div>
+  <h3>How we'll measure success <span class="src">(targets, not guarantees)</span></h3>
+  <table>
+    <tr><th>Level</th><th>KPI</th><th>Baseline</th><th>90-day target</th><th>Measured in</th></tr>
+    <tr><td>Business</td><td>Weekend brunch covers</td><td>Client POS</td><td>+25%</td><td>POS export</td></tr>
+    <tr><td>Business</td><td>Offer-code redemptions</td><td>0</td><td>150 / month</td><td>POS code count</td></tr>
+    <tr><td>Social</td><td>Profile visits and link taps</td><td>Pull at kickoff</td><td>3×</td><td>IG Insights</td></tr>
+    <tr><td>Leading</td><td>Avg reel views</td><td>1,900</td><td>6,000+</td><td>IG Insights</td></tr>
+    <tr><td>Leading</td><td>Engagement rate</td><td>1.1%</td><td>3%+</td><td>IG Insights</td></tr>
+  </table>
+  <div class="foot"><span>Your Agency · Proposal for Kettle &amp; Crumb</span><span>5</span></div>
+</section>
+
+<!-- 6. INVESTMENT -->
+<section class="page">
+  <p class="eyebrow">Investment</p>
+  <h2>Three ways to work together. We recommend Growth.</h2>
+  <div class="tiers">
+    <div class="tier"><h3 style="margin-top:0">Starter</h3><div class="price">₹35,000</div><div class="per">per month + GST</div>
+      <ul><li>Instagram + Google Business Profile</li><li>4 reels, 6 posts, 8 stories a month</li><li>Community management on weekdays</li><li>Content from your existing photos</li><li>Monthly report</li></ul></div>
+    <div class="tier rec"><span class="tag">Recommended</span><h3 style="margin-top:0">Growth</h3><div class="price">₹65,000</div><div class="per">per month + GST</div>
+      <ul><li>Instagram, Google Business Profile and WhatsApp Channel</li><li>8 reels, 8 posts, 15 stories a month</li><li>Community management 7 days a week</li><li><b>Half-day shoot every month</b></li><li>Local ad management (up to ₹40k spend)</li><li>Monthly report and strategy call</li></ul></div>
+    <div class="tier"><h3 style="margin-top:0">Scale</h3><div class="price">₹1,10,000</div><div class="per">per month + GST</div>
+      <ul><li>Everything in Growth</li><li>12–16 reels a month</li><li>2 shoot days a month</li><li>4 local creator collabs a month</li><li>Full-funnel ads and creative testing</li><li>Weekly dashboard</li></ul></div>
+  </div>
+  <h3>Add-ons</h3>
+  <table><tr><th>Item</th><th>Price</th></tr>
+    <tr><td>Extra reel (concept, edit, post)</td><td>₹4,500 each</td></tr>
+    <tr><td>Menu-launch campaign pack (teaser, launch and recap)</td><td>₹30,000 one-off</td></tr></table>
+  <div class="callout"><b>Ad spend</b> is separate and paid directly to Meta (suggested ₹20,000/month). Prices exclude 18% GST. <b>Assumptions:</b> the client provides shoot access before 9 a.m. once a month; one approver; content approved within 48 business hours.</div>
+  <div class="foot"><span>Your Agency · Proposal for Kettle &amp; Crumb</span><span>6</span></div>
+</section>
+
+<!-- 7. HOW WE WORK + NEXT STEPS -->
+<section class="page">
+  <p class="eyebrow">How we work</p>
+  <h2>Simple process, clear commitments</h2>
+  <div class="grid2">
+    <div><h3>Monthly rhythm</h3><ul><li>Week 1: calendar shared by the 25th of the previous month</li><li>48-hour approval window; 2 revision rounds per asset</li><li>Daily community management; urgent DMs flagged on WhatsApp</li><li>Report by the 5th; 30-minute review call</li></ul></div>
+    <div><h3>Not included</h3><ul><li>Ad spend, influencer fees, paid music licences</li><li>Website changes</li><li>Printed collateral</li><li>Crisis PR (quoted separately if needed)</li></ul></div>
+  </div>
+  <h3>Why us</h3>
+  <div class="callout">[Insert 1–2 REAL case studies from agency-profile.json: challenge → actions → result → timeframe. Never invent them.]</div>
+  <p class="eyebrow" style="margin-top:8mm">Next steps</p>
+  <h2>Live in 10 days</h2>
+  <table><tr><th>Step</th><th>Date</th></tr>
+    <tr><td>1. Approve this proposal and pay the first invoice</td><td>By 12 Dec 2026</td></tr>
+    <tr><td>2. Kickoff and brand-voice workshop (60 min)</td><td>15 Dec 2026</td></tr>
+    <tr><td>3. Shoot day, then first content live</td><td>18 Dec / 22 Dec 2026</td></tr></table>
+  <p class="src">Terms: 3-month minimum, then 30 days' notice · 50% of month 1 upfront, then monthly in advance, net 7 · Content IP transfers on payment · Proposal valid 30 days.</p>
+  <div class="sign"><div>Accepted for Kettle &amp; Crumb · name, signature, date</div><div>Your Agency · name, signature, date</div></div>
+  <div class="foot"><span>Your Agency · you@agency.com · +91 00000 00000</span><span>7</span></div>
+</section>
+
+</body>
+</html>

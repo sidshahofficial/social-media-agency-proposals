@@ -1,0 +1,9 @@
+# build output and local artefacts
+*.zip
+qa-shots/
+node_modules/
+# secrets
+.env
+.env.*
+*.key
+*.pem
