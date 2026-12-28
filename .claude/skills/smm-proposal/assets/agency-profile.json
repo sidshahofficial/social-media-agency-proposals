@@ -116,6 +116,11 @@
       "12_reels_monthly": 50000,
       "15_reels_monthly": 70000,
       "note": "8 = branding only; 12 = growth focus + commitment; 15 = growth + 2 franchise reels per 3 months + commitment"
+    },
+    "tiles_porcious_2026_12": {
+      "8_reels_monthly": 50000,
+      "10_reels_monthly": 60000,
+      "15_reels_monthly": 80000
     }
   },
   "terms": {

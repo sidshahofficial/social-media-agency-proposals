@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Porcious Tiles · Social Media Marketing Proposal · Dosti Digital Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#171717; --brand:#FFB700; --gold:#C89B3C; --cream:#F6F1E7; --grey:#F3F4F6; --muted:#6b6b72; --line:#E6E1D6;
+         --hfont:'DM Serif Display', Georgia, serif; --bfont:'Inter','Helvetica Neue',Arial,sans-serif; }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  html,body{ margin:0; padding:0; background:#888 }
+  body{ font-family:var(--bfont); color:var(--ink); font-size:10.5pt; line-height:1.5 }
+  .page{ width:210mm; height:297mm; background:#fff; margin:0 auto 8mm; position:relative; overflow:hidden; padding:30mm 18mm 22mm; break-after:page }
+  .page:last-child{ break-after:auto }
+  @media print{ html,body{background:#fff} .page{margin:0} }
+  .head{ position:absolute; left:18mm; right:18mm; top:10mm; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:3mm }
+  .head img{ height:9mm } .head .c{ font-size:7.5pt; color:var(--muted); text-align:right; line-height:1.45 }
+  .foot{ position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; justify-content:space-between; font-size:7.5pt; color:var(--muted); border-top:1px solid var(--line); padding-top:3mm }
+  .eyebrow{ font-size:8pt; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin:0 0 2.5mm }
+  h1,h2,h3{ margin:0; color:var(--ink); line-height:1.15 }
+  h2{ font-family:var(--hfont); font-weight:400; font-size:22pt; margin-bottom:5mm; max-width:165mm }
+  h3{ font-size:11pt; font-weight:700; margin:5mm 0 2mm }
+  p{ margin:0 0 3mm } .lead{ font-size:11.5pt; color:#2b2b2b }
+  ul{ margin:0 0 3mm; padding-left:5mm } li{ margin-bottom:1.3mm }
+  li::marker{ color:var(--gold) }
+  table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm }
+  th{ text-align:left; background:var(--ink); color:#fff; font-weight:600; padding:2.4mm 3mm }
+  th.g{ background:var(--brand); color:var(--ink) }
+  td{ padding:2.3mm 3mm; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:nth-child(even) td{ background:#FBFAF7 }
+  td.r, th.r{ text-align:right }
+  .note{ font-size:8pt; color:var(--muted) }
+  .callout{ background:var(--cream); border-left:4px solid var(--brand); padding:4mm 5mm; margin:4mm 0; border-radius:0 3mm 3mm 0 }
+  .dark{ background:var(--ink); color:#fff; border-radius:3mm; padding:5mm 6mm; margin:4mm 0 }
+  .dark b{ color:var(--brand) }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm } .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4.5mm; background:#fff }
+  .card h3{ margin-top:0 }
+  .card .k{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:1.5mm }
+  .steps{ counter-reset:s } .step{ display:grid; grid-template-columns:11mm 1fr; gap:3mm; margin-bottom:2.6mm; align-items:start }
+  .step .n{ width:11mm; height:11mm; border-radius:50%; background:var(--brand); color:var(--ink); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt }
+  .step b{ display:block } .step span{ color:#3a3a3a }
+  .chips{ display:flex; flex-wrap:wrap; gap:2mm; margin:2mm 0 4mm } .chip{ background:var(--grey); border-radius:10mm; padding:1.5mm 3.5mm; font-size:9pt }
+  /* packages */
+  .pk{ display:grid; grid-template-columns:1fr 1fr; gap:5mm; margin:4mm 0 3mm }
+  .pkg{ border:1px solid var(--line); border-radius:3mm; padding:5mm; position:relative }
+  .pkg.best{ border:2px solid var(--brand); box-shadow:0 2mm 6mm rgba(255,183,0,.18) }
+  .pkg .badge{ position:absolute; top:-3.2mm; left:5mm; background:var(--brand); color:var(--ink); font-size:7.5pt; font-weight:800; letter-spacing:.08em; padding:.8mm 2.5mm; border-radius:2mm; text-transform:uppercase }
+  .pkg .name{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase }
+  .pkg .vol{ font-family:var(--hfont); font-size:19pt; margin:1mm 0 2mm }
+  .pkg .strike{ text-decoration:line-through; color:var(--muted); font-size:10pt }
+  .pkg .price{ font-family:var(--hfont); font-size:24pt; line-height:1.1 }
+  .pkg .gst{ font-size:8.5pt; color:var(--muted); margin-bottom:3mm }
+  .pkg .meta{ font-size:9pt; border-top:1px dashed var(--line); padding-top:2.5mm }
+  .pkg .meta div{ display:flex; justify-content:space-between; margin-bottom:1mm }
+  /* cover */
+  .cover{ background:var(--ink); color:#fff; padding:0 }
+  .cover .band{ position:absolute; right:0; top:0; width:62mm; height:100%; background:var(--brand) }
+  .cover .logo{ position:absolute; left:18mm; top:18mm; width:44mm } .cover .logo img{ width:100%; display:block }
+  .cover .inner{ position:absolute; left:18mm; right:80mm; top:92mm }
+  .cover .eyebrow{ color:var(--brand) }
+  .cover h1{ font-family:var(--hfont); font-weight:400; color:#fff; font-size:40pt; line-height:1.05; margin-top:3mm }
+  .cover .sub{ font-size:13pt; color:#e9e9e9; margin-top:7mm; max-width:105mm }
+  .cover .tags{ margin-top:8mm; font-size:8.5pt; letter-spacing:.12em; color:#bdbdbd; text-transform:uppercase }
+  .cover .meta{ position:absolute; left:18mm; bottom:20mm; font-size:9.5pt; line-height:1.75; color:#e9e9e9 }
+  .cover .meta b{ color:#fff }
+  .cover .vert{ position:absolute; right:14mm; bottom:20mm; writing-mode:vertical-rl; transform:rotate(180deg); font-weight:800; letter-spacing:.3em; font-size:9pt; color:var(--ink) }
+  .fill{ background:#FFF1C2; outline:1px dashed var(--gold); padding:0 1mm }
+  .cover .fill{ background:rgba(255,183,0,.25); outline-color:var(--brand) }
+  /* closing */
+  .closing{ background:var(--ink); color:#fff; padding:0 }
+  .closing .inner{ position:absolute; left:18mm; right:18mm; top:50mm }
+  .closing .eyebrow{ color:var(--brand) }
+  .mantra div{ font-weight:800; font-size:21pt; letter-spacing:.02em; line-height:1.45 } .mantra div:nth-child(odd){ color:var(--brand) }
+  .closing .sig{ position:absolute; left:18mm; right:18mm; bottom:22mm; display:flex; justify-content:space-between; align-items:flex-end }
+  .closing .sig img{ width:40mm }
+  .sign{ display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:9mm } .sign div{ border-top:1px solid var(--ink); padding-top:2mm; font-size:9pt; color:var(--muted) }
+</style>
+</head>
+<body>
+<style>
+  .pk3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin:5mm 0 4mm }
+  .pk3 .pkg{ padding:5mm 4mm }
+  .pk3 .vol{ font-size:15pt } .pk3 .price{ font-size:19pt } .pk3 .gst{ font-size:8pt }
+  .pk3 .meta{ font-size:8.6pt }
+  table.cmp td, table.cmp th{ font-size:9pt; padding:2mm 2.6mm }
+</style>
+
+<!-- COVER -->
+<section class="page cover">
+  <div class="band"></div>
+  <div class="logo"><img src="logo/logo-gold.png" alt="Dosti Digital Media"></div>
+  <div class="inner">
+    <p class="eyebrow">Social Media Marketing Proposal</p>
+    <h1>Porcious<br>Tiles</h1>
+    <p class="sub">Turning every tile collection into scroll-stopping content, so people see the design, picture it in their space and choose Porcious.</p>
+    <p class="tags">Strategy • Shooting • Creative Direction • Editing • Publishing • Organic Growth</p>
+  </div>
+  <div class="meta">
+    Prepared for <b>Porcious Tiles</b><br>
+    Prepared by <b>Siddharth Shah</b>, Dosti Digital Media<br>
+    Ref. DDM/2026/PT-01 · 28 December 2026 · Valid until 12 January 2027
+  </div>
+  <div class="vert">DOSTI DIGITAL MEDIA</div>
+</section>
+
+<!-- 1. OPPORTUNITY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">01 · The Opportunity</p>
+  <h2>Tiles are chosen with the eyes, and that choice starts on a phone.</h2>
+  <p class="lead">Whether it's a homeowner planning a new kitchen, an architect specifying a project or a builder finishing a site, people want to see how a tile really looks: its finish, its size, its pattern and how it transforms a space.</p>
+  <p>Porcious Tiles already has what visual content needs: collections that change the look of a room, finishes that catch the light and designs that suit every space. Our objective is to show this consistently through short-form reels, so more people discover the collections, imagine them in their own spaces and remember Porcious when it's time to choose.</p>
+  <h3>What we will build</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">Discovery</div><p>Show the collections in a way that earns attention and reaches new buyers every week.</p></div>
+    <div class="card"><div class="k">Desire</div><p>Help viewers picture each tile in their kitchen, bathroom, living room or project.</p></div>
+    <div class="card"><div class="k">Action</div><p>Clear hooks and CTAs that lead to enquiries, showroom visits and brand recall.</p></div>
+  </div>
+  <div class="dark"><b>THE GOAL:</b> make Porcious the name people remember when they think of tiles.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>2</span></div>
+</section>
+
+<!-- 2. CONTENT STRATEGY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">02 · Content Strategy</p>
+  <h2>Product first: the design, the finish, the space.</h2>
+  <table>
+    <tr><th style="width:28%">Content pillar</th><th>What it shows</th><th style="width:18%">Builds</th></tr>
+    <tr><td><b>Collections &amp; New Designs</b></td><td>New launches, trending designs, best sellers and signature collections</td><td>Reach &amp; recall</td></tr>
+    <tr><td><b>Finish &amp; Detail</b></td><td>Close-ups of texture, gloss, matt and natural finishes, sizes and patterns</td><td>Desire</td></tr>
+    <tr><td><b>Room Inspiration</b></td><td>How tiles look in kitchens, bathrooms, living rooms, floors, walls and outdoor spaces</td><td>Imagination</td></tr>
+    <tr><td><b>Tile Guidance</b></td><td>Choosing the right tile for each space, size and finish tips, care and practical advice</td><td>Trust</td></tr>
+    <tr><td><b>Showroom &amp; Projects</b></td><td>Display walkthroughs and finished installations, for homeowners, architects and builders</td><td>Credibility</td></tr>
+  </table>
+  <h3>Shoot-first process: real products, decided live</h3>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Product selection</b><span>Porcious Tiles identifies the priority collections, new arrivals or offers for each shoot.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Live creative direction</b><span>We decide the strongest hook, angle, flow and CTA for each product in front of the camera.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Shoot + presentation</b><span>We guide framing, lighting, product highlighting and on-camera presentation.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Edit + publish</b><span>Platform-ready reels with captions, keywords and hashtags, published on Instagram and cross-posted to Facebook.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>3</span></div>
+</section>
+
+<!-- 3. PACKAGES -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">03 · Package Options</p>
+  <h2>Same strategy and production. Choose your pace.</h2>
+  <div class="pk3">
+    <div class="pkg">
+      <div class="name">Package 01 · Essential</div>
+      <div class="vol">8 Reels / Month</div>
+      <div class="price">₹50,000</div>
+      <div class="gst">per month · + GST</div>
+      <div class="meta"><div><span>3 months</span><b>₹1,50,000</b></div><div><span>Total reels</span><b>24</b></div><div><span>Per reel</span><b>₹6,250</b></div><div><span>Growth commitment</span><b>No</b></div></div>
+    </div>
+    <div class="pkg">
+      <div class="name">Package 02 · Growth</div>
+      <div class="vol">10 Reels / Month</div>
+      <div class="price">₹60,000</div>
+      <div class="gst">per month · + GST</div>
+      <div class="meta"><div><span>3 months</span><b>₹1,80,000</b></div><div><span>Total reels</span><b>30</b></div><div><span>Per reel</span><b>₹6,000</b></div><div><span>Growth commitment</span><b>No</b></div></div>
+    </div>
+    <div class="pkg best">
+      <span class="badge">Best value</span>
+      <div class="name">Package 03 · Growth Plus</div>
+      <div class="vol">15 Reels / Month</div>
+      <div class="price">₹80,000</div>
+      <div class="gst">per month · + GST</div>
+      <div class="meta"><div><span>3 months</span><b>₹2,40,000</b></div><div><span>Total reels</span><b>45</b></div><div><span>Per reel</span><b>₹5,333</b></div><div><span>Growth commitment</span><b>Yes</b></div></div>
+    </div>
+  </div>
+  <table class="cmp">
+    <tr><th>What's included</th><th>01 · Essential</th><th>02 · Growth</th><th class="g">03 · Growth Plus</th></tr>
+    <tr><td>Reels per month / 3 months</td><td>8 / 24</td><td>10 / 30</td><td>15 / 45</td></tr>
+    <tr><td>Monthly planning &amp; live creative direction</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Shooting, editing, captions &amp; hashtags</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Instagram publishing + Facebook cross-posting</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td><b>3-Month Organic Growth Commitment</b></td><td>Not included</td><td>Not included</td><td><b>Included</b></td></tr>
+  </table>
+  <p class="note">All prices are + GST. Minimum duration: 3 months. The full 3-month amount + GST is payable 100% in advance. <b>Payments made are non-refundable.</b></p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>4</span></div>
+</section>
+
+<!-- 4. COMMITMENT + ONBOARDING -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">04 · 3-Month Organic Growth Commitment · Package 03</p>
+  <h2>With Package 03, we put our commitment in writing.</h2>
+  <div class="dark">
+    <p style="margin-bottom:2.5mm"><b>OUR COMMITMENT:</b> with Package 03 (15 reels / month), the total organic Reach and total organic Views of the Porcious Tiles Instagram account during the 3-month engagement will each be higher than in the immediately preceding 3 months.</p>
+    <p style="margin:0"><b>IF WE DON'T ACHIEVE IT:</b> Dosti Digital Media will provide 1 additional month of service at no professional fee, with the same 15 reels per month.</p>
+  </div>
+  <ul>
+    <li><b>Applies to:</b> Package 03 only. Packages 01 and 02 do not include this commitment.</li>
+    <li><b>How it's measured:</b> the previous 3 months of Instagram analytics are recorded as the baseline before we start and compared with the 3-month organic performance at the end.</li>
+    <li><b>Organic only:</b> paid advertising, boosted posts or purchased traffic are excluded.</li>
+    <li><b>What it covers:</b> overall organic Reach and Views. It does not guarantee followers, the virality of individual reels, enquiries, orders, dealer leads or revenue.</li>
+    <li><b>Conditions:</b> applies provided there are no material client-side delays, deletion or archiving of published content, or unagreed changes to the content strategy.</li>
+  </ul>
+  <p class="eyebrow" style="margin-top:6mm">05 · Simple Onboarding</p>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><div><b>Confirm</b><span>Select the package and complete the advance payment.</span></div></div>
+    <div class="step"><div class="n">02</div><div><b>Understand</b><span>We understand the brand, collections, buyers and current priorities.</span></div></div>
+    <div class="step"><div class="n">03</div><div><b>Plan</b><span>Priority collections and the shoot schedule are finalised.</span></div></div>
+    <div class="step"><div class="n">04</div><div><b>Shoot</b><span>We shoot with live hooks, CTAs, product angles and presentation guidance.</span></div></div>
+    <div class="step"><div class="n">05</div><div><b>Go live</b><span>The first reels go live within approximately 5 working days after the completed shoot.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>5</span></div>
+</section>
+
+<!-- 5. WORKING TOGETHER -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">06 · Working Together</p>
+  <h2>Clear roles, so content keeps flowing.</h2>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">What we need from Porcious Tiles</h3>
+      <ul>
+        <li>Shoot-ready products, displays or installed spaces on planned days</li>
+        <li>Timely selection of priority collections</li>
+        <li>Accurate product details: sizes, finishes, prices and offers</li>
+        <li>Access to showroom or project sites where shoots are planned</li>
+        <li>Advance notice of launches, offers or campaigns</li>
+        <li>Instagram and Facebook account access</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Outside the standard package</h3>
+      <ul>
+        <li>Additional reels, additional shoots or reshoots</li>
+        <li>Paid advertising and influencer marketing</li>
+        <li>Catalogue or product photography</li>
+        <li>Drone, long-form or travel-intensive shoots</li>
+        <li>Special campaigns and event coverage</li>
+      </ul>
+      <p class="note">These can be quoted separately whenever required.</p>
+    </div>
+  </div>
+  <h3>Long-term price protection</h3>
+  <p>Choose a 6 or 12-month engagement at onboarding, paid 100% in advance, and the current price stays locked for the full period.</p>
+  <table>
+    <tr><th>Package</th><th class="r">3 Months</th><th class="r">6 Months</th><th class="r">12 Months</th></tr>
+    <tr><td>01 · Essential · 8 reels / month</td><td class="r">₹1,50,000</td><td class="r">₹3,00,000</td><td class="r">₹6,00,000</td></tr>
+    <tr><td>02 · Growth · 10 reels / month</td><td class="r">₹1,80,000</td><td class="r">₹3,60,000</td><td class="r">₹7,20,000</td></tr>
+    <tr><td>03 · Growth Plus · 15 reels / month</td><td class="r">₹2,40,000</td><td class="r">₹4,80,000</td><td class="r">₹9,60,000</td></tr>
+  </table>
+  <p class="note">+ GST.</p>
+  <div class="callout"><b>Priority onboarding.</b> Dosti Digital Media works with limited production bandwidth because our team is personally involved in planning, shooting and execution for every account. Onboarding slots and pricing are confirmed on receipt of the advance payment.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>6</span></div>
+</section>
+
+<!-- 6. TERMS + ACCEPTANCE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">07 · Important Terms</p>
+  <h2>The fine print, kept simple.</h2>
+  <table>
+    <tr><td style="width:30%"><b>Duration &amp; payment</b></td><td>Minimum 3 months. 100% of the selected package + GST is payable in advance. The engagement begins on receipt of payment.</td></tr>
+    <tr><td><b>No refunds</b></td><td><b>Payments made are non-refundable.</b></td></tr>
+    <tr><td><b>Creative execution</b></td><td>Editing, presentation, content style and publishing are executed by Dosti Digital Media based on our professional judgement.</td></tr>
+    <tr><td><b>Product information</b></td><td>Product details, prices and offers shown in content are provided and verified by Porcious Tiles.</td></tr>
+    <tr><td><b>Product copyright</b></td><td>Product selection and the rights to product designs rest with Porcious Tiles. Dosti Digital Media is not responsible for claims or account actions arising from the products shown.</td></tr>
+    <tr><td><b>Delays</b></td><td>Delays in products, information, access or shoot availability may affect the publishing schedule.</td></tr>
+    <tr><td><b>Content usage</b></td><td>Dosti Digital Media may showcase content created during the engagement in its portfolio. This does not transfer ownership of Porcious Tiles' brand or trademarks.</td></tr>
+    <tr><td><b>Platform risks</b></td><td>Dosti Digital Media is not liable for account restrictions, suspensions, data loss or algorithm changes.</td></tr>
+    <tr><td><b>Validity</b></td><td>This proposal is valid until 12 January 2027.</td></tr>
+  </table>
+  <p class="eyebrow" style="margin-top:5mm">08 · Next Steps</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Choose your package and term</b><span>Package 01, 02 or 03, for 3, 6 or 12 months.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Advance payment</b><span>A tax invoice is issued on confirmation, and your onboarding slot is reserved on payment.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Brand meeting &amp; first shoot</b><span>We plan priority collections together and schedule the first shoot.</span></div></div>
+  </div>
+  <p style="margin-top:3mm"><b>Package:</b> ☐ 01 · 8 reels &nbsp; ☐ 02 · 10 reels &nbsp; ☐ 03 · 15 reels &nbsp;&nbsp; <b>Term:</b> ☐ 3 &nbsp; ☐ 6 &nbsp; ☐ 12 months</p>
+  <div class="sign"><div>For Porcious Tiles · name, signature, date</div><div>For Dosti Digital Media · Siddharth Shah · signature, date</div></div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>7</span></div>
+</section>
+
+<!-- CLOSING -->
+<section class="page closing">
+  <div class="inner">
+    <p class="eyebrow">Why Dosti Digital Media?</p>
+    <p style="font-size:12pt; color:#e6e6e6; max-width:150mm">We don't need to manufacture tiles to market them well. Our expertise is knowing how a brand should communicate on social media: what to show, how to open a reel, what keeps attention, how to present a product and where the CTA should lead.</p>
+    <p style="font-size:12pt; color:#fff; max-width:150mm; margin-top:6mm"><b style="color:var(--brand)">Your product knowledge + our social media execution</b> = content designed to earn attention and build recall.</p>
+    <p class="eyebrow" style="margin-top:16mm">The outcome we're working toward</p>
+    <div class="mantra">
+      <div>SEE PORCIOUS TILES.</div>
+      <div>DISCOVER THE COLLECTIONS.</div>
+      <div>PICTURE THEM IN YOUR SPACE.</div>
+      <div>REMEMBER THE BRAND.</div>
+      <div>THINK PORCIOUS WHEN THEY THINK TILES.</div>
+    </div>
+  </div>
+  <div class="sig">
+    <img src="logo/logo-gold.png" alt="Dosti Digital Media">
+    <div style="text-align:right; font-size:9pt; color:#cfcfcf; line-height:1.7">Siddharth Shah · Dosti Digital Media<br>dostidigitalmedia@gmail.com · +91 74879 94655</div>
+  </div>
+</section>
+
+</body>
+</html>
