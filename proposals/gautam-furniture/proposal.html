@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gautam Furniture · Social Media Marketing Proposal · Dosti Digital Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#171717; --brand:#FFB700; --gold:#C89B3C; --cream:#F6F1E7; --grey:#F3F4F6; --muted:#6b6b72; --line:#E6E1D6;
+         --hfont:'DM Serif Display', Georgia, serif; --bfont:'Inter','Helvetica Neue',Arial,sans-serif; }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  html,body{ margin:0; padding:0; background:#888 }
+  body{ font-family:var(--bfont); color:var(--ink); font-size:10.5pt; line-height:1.5 }
+  .page{ width:210mm; height:297mm; background:#fff; margin:0 auto 8mm; position:relative; overflow:hidden; padding:30mm 18mm 22mm; break-after:page }
+  .page:last-child{ break-after:auto }
+  @media print{ html,body{background:#fff} .page{margin:0} }
+  .head{ position:absolute; left:18mm; right:18mm; top:10mm; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:3mm }
+  .head img{ height:9mm } .head .c{ font-size:7.5pt; color:var(--muted); text-align:right; line-height:1.45 }
+  .foot{ position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; justify-content:space-between; font-size:7.5pt; color:var(--muted); border-top:1px solid var(--line); padding-top:3mm }
+  .eyebrow{ font-size:8pt; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin:0 0 2.5mm }
+  h1,h2,h3{ margin:0; color:var(--ink); line-height:1.15 }
+  h2{ font-family:var(--hfont); font-weight:400; font-size:22pt; margin-bottom:5mm; max-width:165mm }
+  h3{ font-size:11pt; font-weight:700; margin:5mm 0 2mm }
+  p{ margin:0 0 3mm } .lead{ font-size:11.5pt; color:#2b2b2b }
+  ul{ margin:0 0 3mm; padding-left:5mm } li{ margin-bottom:1.3mm }
+  li::marker{ color:var(--gold) }
+  table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm }
+  th{ text-align:left; background:var(--ink); color:#fff; font-weight:600; padding:2.4mm 3mm }
+  th.g{ background:var(--brand); color:var(--ink) }
+  td{ padding:2.3mm 3mm; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:nth-child(even) td{ background:#FBFAF7 }
+  td.r, th.r{ text-align:right }
+  .note{ font-size:8pt; color:var(--muted) }
+  .callout{ background:var(--cream); border-left:4px solid var(--brand); padding:4mm 5mm; margin:4mm 0; border-radius:0 3mm 3mm 0 }
+  .dark{ background:var(--ink); color:#fff; border-radius:3mm; padding:5mm 6mm; margin:4mm 0 }
+  .dark b{ color:var(--brand) }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm } .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4.5mm; background:#fff }
+  .card h3{ margin-top:0 }
+  .card .k{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:1.5mm }
+  .steps{ counter-reset:s } .step{ display:grid; grid-template-columns:11mm 1fr; gap:3mm; margin-bottom:2.6mm; align-items:start }
+  .step .n{ width:11mm; height:11mm; border-radius:50%; background:var(--brand); color:var(--ink); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt }
+  .step b{ display:block } .step span{ color:#3a3a3a }
+  .chips{ display:flex; flex-wrap:wrap; gap:2mm; margin:2mm 0 4mm } .chip{ background:var(--grey); border-radius:10mm; padding:1.5mm 3.5mm; font-size:9pt }
+  /* packages */
+  .pk{ display:grid; grid-template-columns:1fr 1fr; gap:5mm; margin:4mm 0 3mm }
+  .pkg{ border:1px solid var(--line); border-radius:3mm; padding:5mm; position:relative }
+  .pkg.best{ border:2px solid var(--brand); box-shadow:0 2mm 6mm rgba(255,183,0,.18) }
+  .pkg .badge{ position:absolute; top:-3.2mm; left:5mm; background:var(--brand); color:var(--ink); font-size:7.5pt; font-weight:800; letter-spacing:.08em; padding:.8mm 2.5mm; border-radius:2mm; text-transform:uppercase }
+  .pkg .name{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase }
+  .pkg .vol{ font-family:var(--hfont); font-size:19pt; margin:1mm 0 2mm }
+  .pkg .strike{ text-decoration:line-through; color:var(--muted); font-size:10pt }
+  .pkg .price{ font-family:var(--hfont); font-size:24pt; line-height:1.1 }
+  .pkg .gst{ font-size:8.5pt; color:var(--muted); margin-bottom:3mm }
+  .pkg .meta{ font-size:9pt; border-top:1px dashed var(--line); padding-top:2.5mm }
+  .pkg .meta div{ display:flex; justify-content:space-between; margin-bottom:1mm }
+  /* cover */
+  .cover{ background:var(--ink); color:#fff; padding:0 }
+  .cover .band{ position:absolute; right:0; top:0; width:62mm; height:100%; background:var(--brand) }
+  .cover .logo{ position:absolute; left:18mm; top:18mm; width:44mm } .cover .logo img{ width:100%; display:block }
+  .cover .inner{ position:absolute; left:18mm; right:80mm; top:92mm }
+  .cover .eyebrow{ color:var(--brand) }
+  .cover h1{ font-family:var(--hfont); font-weight:400; color:#fff; font-size:40pt; line-height:1.05; margin-top:3mm }
+  .cover .sub{ font-size:13pt; color:#e9e9e9; margin-top:7mm; max-width:105mm }
+  .cover .tags{ margin-top:8mm; font-size:8.5pt; letter-spacing:.12em; color:#bdbdbd; text-transform:uppercase }
+  .cover .meta{ position:absolute; left:18mm; bottom:20mm; font-size:9.5pt; line-height:1.75; color:#e9e9e9 }
+  .cover .meta b{ color:#fff }
+  .cover .vert{ position:absolute; right:14mm; bottom:20mm; writing-mode:vertical-rl; transform:rotate(180deg); font-weight:800; letter-spacing:.3em; font-size:9pt; color:var(--ink) }
+  .fill{ background:#FFF1C2; outline:1px dashed var(--gold); padding:0 1mm }
+  .cover .fill{ background:rgba(255,183,0,.25); outline-color:var(--brand) }
+  /* closing */
+  .closing{ background:var(--ink); color:#fff; padding:0 }
+  .closing .inner{ position:absolute; left:18mm; right:18mm; top:50mm }
+  .closing .eyebrow{ color:var(--brand) }
+  .mantra div{ font-weight:800; font-size:21pt; letter-spacing:.02em; line-height:1.45 } .mantra div:nth-child(odd){ color:var(--brand) }
+  .closing .sig{ position:absolute; left:18mm; right:18mm; bottom:22mm; display:flex; justify-content:space-between; align-items:flex-end }
+  .closing .sig img{ width:40mm }
+  .sign{ display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:9mm } .sign div{ border-top:1px solid var(--ink); padding-top:2mm; font-size:9pt; color:var(--muted) }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="page cover">
+  <div class="band"></div>
+  <div class="logo"><img src="logo/logo-gold.png" alt="Dosti Digital Media"></div>
+  <div class="inner">
+    <p class="eyebrow">Social Media Marketing Proposal</p>
+    <h1>Gautam<br>Furniture</h1>
+    <p class="sub">Turning beautiful furniture into scroll-stopping content, so more people see it, picture it in their home and walk into your showroom.</p>
+    <p class="tags">Strategy • Shooting • Creative Direction • Editing • Publishing</p>
+  </div>
+  <div class="meta">
+    Prepared for <b>Mr. Abhishek Sheth</b>, Gautam Furniture<br>
+    Prepared by <b>Dosti Digital Media</b><br>
+    Ref. DDM/2026/GF-01 · 7 December 2026 · Valid until 22 December 2026
+  </div>
+  <div class="vert">DOSTI DIGITAL MEDIA</div>
+</section>
+
+<!-- 1. OPPORTUNITY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">01 · The Opportunity</p>
+  <h2>People decide on furniture long before they reach the showroom.</h2>
+  <p class="lead">Furniture is a big, considered purchase. Customers want to see the size, the finish, the comfort and how a piece will look in a real room, and today they start that search on their phones.</p>
+  <p>Gautam Furniture already has what short-form video needs: large, visual products, real craftsmanship and pieces that change how a home feels. The opportunity is to show that collection consistently, in a way that is easy to watch, easy to imagine at home and memorable enough that people think of Gautam Furniture when they are ready to buy.</p>
+  <div class="dark"><b>THE GOAL:</b> make Gautam Furniture the name people remember when they think of furnishing a home.</div>
+  <h3>What we will build</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">Discovery</div><p>Show the collection in a way that earns attention and reaches new local buyers every week.</p></div>
+    <div class="card"><div class="k">Desire</div><p>Help viewers picture each piece in their own living room, bedroom or dining space.</p></div>
+    <div class="card"><div class="k">Action</div><p>Clear hooks and CTAs that lead to showroom visits, enquiries and brand recall.</p></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>2</span></div>
+</section>
+
+<!-- 2. CONTENT APPROACH -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">02 · Our Content Approach</p>
+  <h2>Shoot-first: real products, decided live, no lengthy scripting cycle.</h2>
+  <p>Because Gautam Furniture is a product-led business with changing stock and new arrivals, we recommend a flexible shoot-first approach rather than fixed pre-written scripts. Content stays current, natural and true to what's actually on your showroom floor.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Product selection</b><span>Gautam Furniture identifies the priority pieces, new arrivals, offers or collections for the shoot.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Live creative direction</b><span>We decide the strongest hook, angle, flow and CTA for each piece, right in front of the camera.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Shoot + presentation</b><span>We guide framing, on-camera delivery, product highlighting and room styling during the shoot.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Edit + publish</b><span>We turn the footage into platform-ready reels and handle captions, keywords, hashtags and publishing.</span></div></div>
+  </div>
+  <h3>Content directions we can explore</h3>
+  <div class="chips">
+    <span class="chip">New arrivals &amp; trending designs</span><span class="chip">Sofas, beds, dining &amp; wardrobes</span><span class="chip">Room-by-room setups</span>
+    <span class="chip">Wood, fabric &amp; finish close-ups</span><span class="chip">Size &amp; space guides</span><span class="chip">Storage &amp; space-saving pieces</span>
+    <span class="chip">Customisation options</span><span class="chip">Furniture buying tips</span><span class="chip">Wedding &amp; festive season</span>
+    <span class="chip">Best sellers &amp; value picks</span><span class="chip">Showroom walkthroughs</span>
+  </div>
+  <h3>Sample reel ideas</h3>
+  <table>
+    <tr><th style="width:52%">Opening hook</th><th>Format</th><th>Goal</th></tr>
+    <tr><td>"This sofa looks premium. Guess the price."</td><td>Product reveal</td><td>Reach, engagement</td></tr>
+    <tr><td>"3 things to check before you buy a sofa."</td><td>Buying tips</td><td>Trust, saves</td></tr>
+    <tr><td>"Small bedroom? This bed stores everything."</td><td>Feature demo</td><td>Desire, enquiries</td></tr>
+    <tr><td>"Our whole showroom in 30 seconds."</td><td>Walkthrough</td><td>Showroom visits</td></tr>
+  </table>
+  <p class="note">Ideas are indicative. Final hooks are decided live on shoot day based on the products available. Product prices, materials and offers shown in content are confirmed by Gautam Furniture.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>3</span></div>
+</section>
+
+<!-- 3. PACKAGES -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">03 · Choose the Right Growth Pace</p>
+  <h2>Same strategy and production. Growth adds volume and our growth commitment.</h2>
+  <div class="pk">
+    <div class="pkg">
+      <div class="name">Package 01 · Essential</div>
+      <div class="vol">8 Reels / Month</div>
+      <div class="price">₹1,20,000</div>
+      <div class="gst">for 3 months · + applicable GST</div>
+      <div class="meta"><div><span>Total reels</span><b>24</b></div><div><span>Monthly equivalent</span><b>₹40,000</b></div><div><span>Per reel</span><b>₹5,000</b></div><div><span>Growth commitment</span><b>Not included</b></div></div>
+    </div>
+    <div class="pkg best">
+      <span class="badge">Special price · best value</span>
+      <div class="name">Package 02 · Growth</div>
+      <div class="vol">15 Reels / Month</div>
+      <div><span class="strike">₹2,10,000</span></div>
+      <div class="price">₹1,80,000</div>
+      <div class="gst">for 3 months · + applicable GST · you save ₹30,000</div>
+      <div class="meta"><div><span>Total reels</span><b>45</b></div><div><span>Monthly equivalent</span><b>₹60,000</b></div><div><span>Per reel</span><b>₹4,000</b></div><div><span>Growth commitment</span><b>Included</b></div></div>
+    </div>
+  </div>
+  <table>
+    <tr><th>What's included</th><th>Essential</th><th class="g">Growth</th></tr>
+    <tr><td>Reels per month / total</td><td>8 / 24</td><td>15 / 45</td></tr>
+    <tr><td>Monthly content direction &amp; planning</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Video shooting with live creative direction</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Live hooks, talking points &amp; CTAs</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Editing, captions, keywords &amp; hashtags</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Instagram publishing + Facebook Page cross-posting</td><td>Included + complimentary</td><td>Included + complimentary</td></tr>
+    <tr><td><b>3-Month Organic Growth Commitment</b></td><td>Not included</td><td><b>Included</b></td></tr>
+  </table>
+  <p class="note" style="margin-top:4mm">All prices are + applicable GST. Payment terms: the full package amount + GST is payable 100% in advance, before onboarding and commencement of work. Minimum duration: 3 months.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>4</span></div>
+</section>
+
+<!-- 4. COMMITMENT + ONBOARDING -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">04 · 3-Month Organic Growth Commitment · Growth Package</p>
+  <h2>With the Growth package, we put our commitment in writing.</h2>
+  <div class="dark">
+    <p style="margin-bottom:2.5mm"><b>OUR COMMITMENT:</b> with the Growth package (15 reels / month), the total organic Reach and total organic Views of the Gautam Furniture Instagram account during the 3-month engagement will each be higher than in the immediately preceding 3 months.</p>
+    <p style="margin:0"><b>IF WE DON'T ACHIEVE IT:</b> Dosti Digital Media will provide 1 additional month of service at no professional fee, with the same 15 reels per month.</p>
+  </div>
+  <ul>
+    <li><b>Applies to:</b> the Growth package only. The Essential package does not include this commitment.</li>
+    <li><b>How it's measured:</b> before we start, the previous 3 months of Instagram analytics are recorded as the baseline. At the end of the engagement, the 3-month organic performance is compared with that baseline.</li>
+    <li><b>Organic only:</b> paid advertising, boosted posts or purchased traffic are excluded from the comparison.</li>
+    <li><b>What it covers:</b> overall organic Reach and Views. It does not guarantee the virality of individual reels, followers, enquiries, showroom visits, leads, orders, sales, revenue or conversion rate.</li>
+    <li><b>Conditions:</b> applies provided there are no material client-side delays, deletion or archiving of published content, or unagreed changes to the content strategy.</li>
+  </ul>
+  <p class="eyebrow" style="margin-top:7mm">05 · Simple Onboarding</p>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><div><b>Confirm</b><span>Select the package and complete the advance payment.</span></div></div>
+    <div class="step"><div class="n">02</div><div><b>Understand</b><span>We understand the brand, key categories, customers and current product priorities.</span></div></div>
+    <div class="step"><div class="n">03</div><div><b>Plan</b><span>Priority products and shoot requirements are finalised.</span></div></div>
+    <div class="step"><div class="n">04</div><div><b>Shoot</b><span>We shoot with live hooks, CTAs, product angles and presentation guidance.</span></div></div>
+    <div class="step"><div class="n">05</div><div><b>Go live</b><span>We edit, optimise and begin publishing, generally within about 5 working days after the completed shoot.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>5</span></div>
+</section>
+
+<!-- 5. WORKING TOGETHER -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">06 · Working Together</p>
+  <h2>Clear roles, so content keeps flowing.</h2>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">What we need from Gautam Furniture</h3>
+      <ul>
+        <li>Shoot-ready products and timely selection of priority pieces and categories</li>
+        <li>Accurate product details: materials, sizes, prices, offers and specifications</li>
+        <li>Showroom access and availability on scheduled shoot days</li>
+        <li>Required Instagram and Facebook account access</li>
+        <li>Advance notice of new arrivals, festive offers or campaigns</li>
+        <li>Verification of product information whenever required</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Outside the standard package</h3>
+      <ul>
+        <li>Additional reels, additional or special shoots, extensive reshoots</li>
+        <li>Paid advertising, boosting and influencer marketing</li>
+        <li>Professional catalogue or product photography</li>
+        <li>Drone shoots, long-form videos, travel-intensive shoots</li>
+        <li>Special campaign productions or other work outside the agreed scope</li>
+      </ul>
+      <p class="note">These can be quoted separately whenever required.</p>
+    </div>
+  </div>
+  <h3>Long-term price protection</h3>
+  <p>Production and creative costs change with team, software and operating requirements, so pricing after the initial term may be revised. To keep continuity, the current rate can be locked for 6 or 12 months with 100% advance payment for the selected period.</p>
+  <table>
+    <tr><th>Plan</th><th class="r">3 Months</th><th class="r">6 Months</th><th class="r">12 Months</th></tr>
+    <tr><td>Essential · 8 reels / month</td><td class="r">₹1,20,000</td><td class="r">₹2,40,000</td><td class="r">₹4,80,000</td></tr>
+    <tr><td>Growth · 15 reels / month <b>(special price locked)</b></td><td class="r">₹1,80,000</td><td class="r">₹3,60,000</td><td class="r">₹7,20,000</td></tr>
+  </table>
+  <p class="note">+ applicable GST. The Growth special price stays locked for the full 6 or 12 months.</p>
+  <div class="callout"><b>Priority onboarding.</b> Dosti Digital Media works with limited production bandwidth because our team is personally involved in strategy, shooting, creative direction and execution. New projects are onboarded based on available capacity, and pricing is confirmed only on receipt of the advance payment. Early confirmation reserves your slot and locks the special price.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>6</span></div>
+</section>
+
+<!-- 6. TERMS + ACCEPTANCE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">07 · Important Terms</p>
+  <h2>The fine print, kept simple.</h2>
+  <table>
+    <tr><td style="width:34%"><b>Duration &amp; payment</b></td><td>Minimum 3 months. 100% of the selected package plus GST is payable in advance. The engagement begins on receipt of payment.</td></tr>
+    <tr><td><b>Creative execution</b></td><td>Editing, presentation, content style and publishing are executed by Dosti Digital Media based on our professional judgement of what best suits the profile and its organic growth.</td></tr>
+    <tr><td><b>Delays</b></td><td>Delays in products, information, access, factual confirmation or shoot availability may affect the publishing schedule.</td></tr>
+    <tr><td><b>Content usage</b></td><td>Dosti Digital Media may showcase or repost content created during the engagement for its portfolio, social media, website, presentations and marketing. This does not transfer ownership of Gautam Furniture's trademarks, confidential information or brand assets.</td></tr>
+    <tr><td><b>Platform dependency</b></td><td>Performance depends on algorithms, audience behaviour, trends and platform policies. Dosti Digital Media is not responsible for platform outages, restrictions, suspensions, data loss or algorithm-level changes in distribution.</td></tr>
+    <tr><td><b>Cancellation</b></td><td>Once the engagement has commenced, the advance payment is non-refundable. Exceptional requests are discussed and settled based on work completed.</td></tr>
+    <tr><td><b>Validity</b></td><td>This proposal and its special pricing are valid until 22 December 2026.</td></tr>
+  </table>
+  <p class="eyebrow" style="margin-top:6mm">08 · Next Steps</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Confirm your package</b><span>Essential (8 reels) or Growth (15 reels) and the term: 3, 6 or 12 months.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Advance payment</b><span>Tax invoice issued on confirmation; your onboarding slot is reserved on payment.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Brand meeting &amp; first shoot</b><span>We plan priority products together and schedule the first shoot day.</span></div></div>
+  </div>
+  <p style="margin-top:5mm"><b>Selected package:</b> ☐ Essential · 8 reels &nbsp;&nbsp; ☐ Growth · 15 reels &nbsp;&nbsp;&nbsp; <b>Term:</b> ☐ 3 months &nbsp; ☐ 6 months &nbsp; ☐ 12 months</p>
+  <div class="sign"><div>For Gautam Furniture · name, signature, date</div><div>For Dosti Digital Media · name, signature, date</div></div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>7</span></div>
+</section>
+
+<!-- CLOSING -->
+<section class="page closing">
+  <div class="inner">
+    <p class="eyebrow">Why Dosti Digital Media?</p>
+    <p style="font-size:12pt; color:#e6e6e6; max-width:150mm">We don't need to make furniture to market it well. Our expertise is knowing how a business should communicate on social media: what to show, how to open a reel, what keeps attention, how to present a product and where the CTA should lead.</p>
+    <p style="font-size:12pt; color:#fff; max-width:150mm; margin-top:6mm"><b style="color:var(--brand)">Your product knowledge + our social media execution</b> = content designed to earn attention and build recall.</p>
+    <p class="eyebrow" style="margin-top:16mm">The outcome we're working toward</p>
+    <div class="mantra">
+      <div>SEE GAUTAM FURNITURE.</div>
+      <div>DISCOVER THE COLLECTION.</div>
+      <div>PICTURE IT AT HOME.</div>
+      <div>REMEMBER THE BRAND.</div>
+      <div>THINK GAUTAM WHEN THEY THINK FURNITURE.</div>
+    </div>
+  </div>
+  <div class="sig">
+    <img src="logo/logo-gold.png" alt="Dosti Digital Media">
+    <div style="text-align:right; font-size:9pt; color:#cfcfcf; line-height:1.7">Building Brands. Creating Connections.<br>dostidigitalmedia@gmail.com · +91 74879 94655</div>
+  </div>
+</section>
+
+</body>
+</html>

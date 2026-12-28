@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aastha Desai · Personal Branding Proposal · Dosti Digital Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#171717; --brand:#FFB700; --gold:#C89B3C; --cream:#F6F1E7; --grey:#F3F4F6; --muted:#6b6b72; --line:#E6E1D6;
+         --hfont:'DM Serif Display', Georgia, serif; --bfont:'Inter','Helvetica Neue',Arial,sans-serif; }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  html,body{ margin:0; padding:0; background:#888 }
+  body{ font-family:var(--bfont); color:var(--ink); font-size:10.5pt; line-height:1.5 }
+  .page{ width:210mm; height:297mm; background:#fff; margin:0 auto 8mm; position:relative; overflow:hidden; padding:30mm 18mm 22mm; break-after:page }
+  .page:last-child{ break-after:auto }
+  @media print{ html,body{background:#fff} .page{margin:0} }
+  .head{ position:absolute; left:18mm; right:18mm; top:10mm; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:3mm }
+  .head img{ height:9mm } .head .c{ font-size:7.5pt; color:var(--muted); text-align:right; line-height:1.45 }
+  .foot{ position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; justify-content:space-between; font-size:7.5pt; color:var(--muted); border-top:1px solid var(--line); padding-top:3mm }
+  .eyebrow{ font-size:8pt; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin:0 0 2.5mm }
+  h1,h2,h3{ margin:0; color:var(--ink); line-height:1.15 }
+  h2{ font-family:var(--hfont); font-weight:400; font-size:22pt; margin-bottom:5mm; max-width:165mm }
+  h3{ font-size:11pt; font-weight:700; margin:5mm 0 2mm }
+  p{ margin:0 0 3mm } .lead{ font-size:11.5pt; color:#2b2b2b }
+  ul{ margin:0 0 3mm; padding-left:5mm } li{ margin-bottom:1.3mm }
+  li::marker{ color:var(--gold) }
+  table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm }
+  th{ text-align:left; background:var(--ink); color:#fff; font-weight:600; padding:2.4mm 3mm }
+  th.g{ background:var(--brand); color:var(--ink) }
+  td{ padding:2.3mm 3mm; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:nth-child(even) td{ background:#FBFAF7 }
+  td.r, th.r{ text-align:right }
+  .note{ font-size:8pt; color:var(--muted) }
+  .callout{ background:var(--cream); border-left:4px solid var(--brand); padding:4mm 5mm; margin:4mm 0; border-radius:0 3mm 3mm 0 }
+  .dark{ background:var(--ink); color:#fff; border-radius:3mm; padding:5mm 6mm; margin:4mm 0 }
+  .dark b{ color:var(--brand) }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm } .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4.5mm; background:#fff }
+  .card h3{ margin-top:0 }
+  .card .k{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:1.5mm }
+  .steps{ counter-reset:s } .step{ display:grid; grid-template-columns:11mm 1fr; gap:3mm; margin-bottom:2.6mm; align-items:start }
+  .step .n{ width:11mm; height:11mm; border-radius:50%; background:var(--brand); color:var(--ink); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt }
+  .step b{ display:block } .step span{ color:#3a3a3a }
+  .chips{ display:flex; flex-wrap:wrap; gap:2mm; margin:2mm 0 4mm } .chip{ background:var(--grey); border-radius:10mm; padding:1.5mm 3.5mm; font-size:9pt }
+  /* packages */
+  .pk{ display:grid; grid-template-columns:1fr 1fr; gap:5mm; margin:4mm 0 3mm }
+  .pkg{ border:1px solid var(--line); border-radius:3mm; padding:5mm; position:relative }
+  .pkg.best{ border:2px solid var(--brand); box-shadow:0 2mm 6mm rgba(255,183,0,.18) }
+  .pkg .badge{ position:absolute; top:-3.2mm; left:5mm; background:var(--brand); color:var(--ink); font-size:7.5pt; font-weight:800; letter-spacing:.08em; padding:.8mm 2.5mm; border-radius:2mm; text-transform:uppercase }
+  .pkg .name{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase }
+  .pkg .vol{ font-family:var(--hfont); font-size:19pt; margin:1mm 0 2mm }
+  .pkg .strike{ text-decoration:line-through; color:var(--muted); font-size:10pt }
+  .pkg .price{ font-family:var(--hfont); font-size:24pt; line-height:1.1 }
+  .pkg .gst{ font-size:8.5pt; color:var(--muted); margin-bottom:3mm }
+  .pkg .meta{ font-size:9pt; border-top:1px dashed var(--line); padding-top:2.5mm }
+  .pkg .meta div{ display:flex; justify-content:space-between; margin-bottom:1mm }
+  /* cover */
+  .cover{ background:var(--ink); color:#fff; padding:0 }
+  .cover .band{ position:absolute; right:0; top:0; width:62mm; height:100%; background:var(--brand) }
+  .cover .logo{ position:absolute; left:18mm; top:18mm; width:44mm } .cover .logo img{ width:100%; display:block }
+  .cover .inner{ position:absolute; left:18mm; right:80mm; top:92mm }
+  .cover .eyebrow{ color:var(--brand) }
+  .cover h1{ font-family:var(--hfont); font-weight:400; color:#fff; font-size:40pt; line-height:1.05; margin-top:3mm }
+  .cover .sub{ font-size:13pt; color:#e9e9e9; margin-top:7mm; max-width:105mm }
+  .cover .tags{ margin-top:8mm; font-size:8.5pt; letter-spacing:.12em; color:#bdbdbd; text-transform:uppercase }
+  .cover .meta{ position:absolute; left:18mm; bottom:20mm; font-size:9.5pt; line-height:1.75; color:#e9e9e9 }
+  .cover .meta b{ color:#fff }
+  .cover .vert{ position:absolute; right:14mm; bottom:20mm; writing-mode:vertical-rl; transform:rotate(180deg); font-weight:800; letter-spacing:.3em; font-size:9pt; color:var(--ink) }
+  .fill{ background:#FFF1C2; outline:1px dashed var(--gold); padding:0 1mm }
+  .cover .fill{ background:rgba(255,183,0,.25); outline-color:var(--brand) }
+  /* closing */
+  .closing{ background:var(--ink); color:#fff; padding:0 }
+  .closing .inner{ position:absolute; left:18mm; right:18mm; top:50mm }
+  .closing .eyebrow{ color:var(--brand) }
+  .mantra div{ font-weight:800; font-size:21pt; letter-spacing:.02em; line-height:1.45 } .mantra div:nth-child(odd){ color:var(--brand) }
+  .closing .sig{ position:absolute; left:18mm; right:18mm; bottom:22mm; display:flex; justify-content:space-between; align-items:flex-end }
+  .closing .sig img{ width:40mm }
+  .sign{ display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:9mm } .sign div{ border-top:1px solid var(--ink); padding-top:2mm; font-size:9pt; color:var(--muted) }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="page cover">
+  <div class="band"></div>
+  <div class="logo"><img src="logo/logo-gold.png" alt="Dosti Digital Media"></div>
+  <div class="inner">
+    <p class="eyebrow">Personal Branding &amp; Social Media Growth Proposal</p>
+    <h1>Aastha<br>Desai</h1>
+    <p class="sub">Building the designer people trust before they design their home.</p>
+    <p class="tags">Strategy • Scripting • Shooting • Editing • Publishing • Organic Growth</p>
+  </div>
+  <div class="meta">
+    Prepared for <b>Ms. Aastha Desai</b>, Interior Designer<br>
+    Prepared by <b>Siddharth Shah</b>, Dosti Digital Media<br>
+    Ref. DDM/2026/AD-01 · 14 December 2026 · Valid until 29 December 2026
+  </div>
+  <div class="vert">DOSTI DIGITAL MEDIA</div>
+</section>
+
+<!-- 1. OPPORTUNITY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">01 · The Opportunity</p>
+  <h2>People don't hire an interior designer. They hire a person whose taste they trust.</h2>
+  <p class="lead">A home interior is one of the biggest and most personal investments a family makes. Before they call a designer, people want to know how she thinks, what her work looks like and whether they can trust her with their home.</p>
+  <p>Ms. Aastha Desai already has what builds that trust: design knowledge, real projects and a clear point of view. Our objective is to turn this expertise into a strong personal brand, so homeowners recognise her, learn from her and think of her first when they plan their interiors.</p>
+  <h3>Objectives</h3>
+  <ul>
+    <li><b>Personal brand:</b> establish Aastha Desai as a recognised, credible interior design voice</li>
+    <li><b>Authority:</b> show her design thinking, process and expertise through educational content</li>
+    <li><b>Trust:</b> let people see real projects, transformations and the way she works</li>
+    <li><b>Visibility:</b> build consistent organic reach and discoverability on Instagram</li>
+    <li><b>Opportunities:</b> make it natural for homeowners and businesses to reach out for projects</li>
+    <li><b>Brand equity:</b> build a long-term digital asset around her name</li>
+  </ul>
+  <div class="dark"><b>THE GOAL:</b> when someone in your city thinks "I need an interior designer", the name that comes to mind is Aastha Desai.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>2</span></div>
+</section>
+
+<!-- 2. CONTENT STRATEGY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">02 · Content Strategy</p>
+  <h2>Five content pillars, each building a different kind of trust.</h2>
+  <table>
+    <tr><th style="width:30%">Pillar</th><th>What it covers</th><th style="width:20%">Builds</th></tr>
+    <tr><td><b>Design Education</b></td><td>Common interior mistakes and fixes, space planning, lighting, colour, layouts for 2BHK and 3BHK homes</td><td>Reach &amp; saves</td></tr>
+    <tr><td><b>Projects &amp; Transformations</b></td><td>Site walkthroughs, before-and-after reveals, design concepts and execution stories</td><td>Proof &amp; desire</td></tr>
+    <tr><td><b>Smart Choices</b></td><td>Materials and finishes, where to spend and where to save, modular vs custom, practical trends</td><td>Credibility</td></tr>
+    <tr><td><b>Aastha's View</b></td><td>Her design philosophy, journey, opinions and the way she approaches every home</td><td>Personal connection</td></tr>
+    <tr><td><b>Behind the Design</b></td><td>Site visits, material selection, client discussions and a day in the life of a designer</td><td>Authenticity</td></tr>
+  </table>
+  <h3>How the content will evolve over 3 months</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">Month 1</div><h3>Get noticed</h3><p>Education-led reels that answer common homeowner questions and build reach.</p></div>
+    <div class="card"><div class="k">Month 2</div><h3>Show the work</h3><p>Projects, transformations and process, so viewers see her design in real homes.</p></div>
+    <div class="card"><div class="k">Month 3</div><h3>Build trust</h3><p>Her perspective, behind the scenes and clear CTAs that invite enquiries.</p></div>
+  </div>
+  <p class="note" style="margin-top:4mm">Every reel is structured with a strong hook, audience-retention elements and an appropriate CTA. Content language is finalised during the brand meeting.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>3</span></div>
+</section>
+
+<!-- 3. SAMPLE REELS + PRODUCTION -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">03 · Sample Reel Ideas</p>
+  <h2>The kind of content that makes people stop, learn and remember.</h2>
+  <table>
+    <tr><th style="width:56%">Opening hook</th><th>Pillar</th></tr>
+    <tr><td>"The one mistake I see in almost every home I visit."</td><td>Design Education</td></tr>
+    <tr><td>"Your 2BHK can feel bigger with just three changes."</td><td>Design Education</td></tr>
+    <tr><td>"Laminate or veneer? Here's where your money should go."</td><td>Smart Choices</td></tr>
+    <tr><td>"Walk with me through this finished home."</td><td>Projects &amp; Transformations</td></tr>
+    <tr><td>"This is how I start every new project."</td><td>Aastha's View</td></tr>
+    <tr><td>"A day at site with an interior designer."</td><td>Behind the Design</td></tr>
+  </table>
+  <p class="note">Indicative ideas. Final topics are planned with you after the brand meeting.</p>
+  <p class="eyebrow" style="margin-top:6mm">04 · What We Handle</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Strategy &amp; planning</b><span>Content direction, monthly topic planning and research around your expertise and audience.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Script writing</b><span>Scripts with strong hooks, simple explanations and natural on-camera delivery in your style.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Shooting &amp; direction</b><span>Professional shooting with guidance on delivery, hooks and CTAs, at your studio or project sites where planned.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Editing</b><span>Subtitles, graphics, text animation, sound synchronisation and final optimisation.</span></div></div>
+    <div class="step"><div class="n">5</div><div><b>Publishing &amp; optimisation</b><span>Instagram publishing with keyword-focused captions and hashtags; Facebook Page cross-posting as a complimentary benefit.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>4</span></div>
+</section>
+
+<!-- 4. PACKAGES -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">05 · Package Options</p>
+  <h2>Same strategy and production. Package 02 adds volume and our growth commitment.</h2>
+  <div class="pk">
+    <div class="pkg">
+      <div class="name">Package 01</div>
+      <div class="vol">8 Reels / Month</div>
+      <div class="price">₹1,20,000</div>
+      <div class="gst">for 3 months · + GST</div>
+      <div class="meta"><div><span>Monthly</span><b>₹40,000</b></div><div><span>Total reels</span><b>24</b></div><div><span>Growth commitment</span><b>Not included</b></div></div>
+    </div>
+    <div class="pkg best">
+      <span class="badge">Faster growth</span>
+      <div class="name">Package 02</div>
+      <div class="vol">13–15 Reels / Month</div>
+      <div class="price">₹2,10,000</div>
+      <div class="gst">for 3 months · + GST</div>
+      <div class="meta"><div><span>Monthly</span><b>₹70,000</b></div><div><span>Total reels</span><b>40–45</b></div><div><span>Growth commitment</span><b>Included</b></div></div>
+    </div>
+  </div>
+  <table>
+    <tr><th>What's included</th><th>Package 01</th><th class="g">Package 02</th></tr>
+    <tr><td>Reels per month / total over 3 months</td><td>8 / 24</td><td>13–15 / 40–45</td></tr>
+    <tr><td>Strategy, research &amp; monthly content planning</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Script writing</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Shooting &amp; on-camera direction</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Editing with subtitles, graphics &amp; sound</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Instagram publishing + Facebook Page cross-posting</td><td>Included + complimentary</td><td>Included + complimentary</td></tr>
+    <tr><td><b>3-Month Organic Growth Commitment</b></td><td>Not included</td><td><b>Included</b></td></tr>
+  </table>
+  <p class="note">All prices are + GST. Payment terms: the full 3-month package amount + GST is payable 100% in advance, before onboarding and commencement of work. Minimum duration: 3 months.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>5</span></div>
+</section>
+
+<!-- 5. COMMITMENT + ONBOARDING -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">06 · 3-Month Organic Growth Commitment · Package 02</p>
+  <h2>With Package 02, we put our commitment in writing.</h2>
+  <div class="dark">
+    <p style="margin-bottom:2.5mm"><b>OUR COMMITMENT:</b> with Package 02, the total organic Reach and total organic Views of your Instagram account during the 3-month engagement will each be higher than in the immediately preceding 3 months.</p>
+    <p style="margin:0"><b>IF WE DON'T ACHIEVE IT:</b> Dosti Digital Media will provide 1 additional month of service at no professional fee, with the same number of reels per month as Package 02.</p>
+  </div>
+  <ul>
+    <li><b>Applies to:</b> Package 02 only. Package 01 does not include this commitment.</li>
+    <li><b>How it's measured:</b> the previous 3 months of Instagram analytics are recorded as the baseline before we start and compared with the 3-month organic performance at the end.</li>
+    <li><b>Organic only:</b> paid advertising, boosted posts or purchased traffic are excluded.</li>
+    <li><b>What it covers:</b> overall organic Reach and Views. It does not guarantee the virality of individual reels, followers, enquiries, projects, revenue or conversion rate.</li>
+    <li><b>Conditions:</b> applies provided there are no material client-side delays, deletion or archiving of published content, or unagreed changes to the content strategy.</li>
+  </ul>
+  <p class="eyebrow" style="margin-top:6mm">07 · Onboarding &amp; Execution</p>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><div><b>Payment</b><span>100% of the selected package + GST is paid in advance. The engagement begins on receipt.</span></div></div>
+    <div class="step"><div class="n">02</div><div><b>Brand understanding meeting</b><span>Your expertise, style, projects, target clients, positioning and frequently asked questions.</span></div></div>
+    <div class="step"><div class="n">03</div><div><b>Scripting · approx. 7 working days</b><span>Our script writer researches, structures and prepares the scripts.</span></div></div>
+    <div class="step"><div class="n">04</div><div><b>Your review</b><span>Scripts are shared with you to check facts and technical details before shooting.</span></div></div>
+    <div class="step"><div class="n">05</div><div><b>Shooting</b><span>We guide presentation, delivery, hooks, CTAs and reasonable retakes.</span></div></div>
+    <div class="step"><div class="n">06</div><div><b>Editing &amp; go-live</b><span>The first reels go live within approximately 5 working days after the completed shoot.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>6</span></div>
+</section>
+
+<!-- 6. WORKING TOGETHER -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">08 · Working Together</p>
+  <h2>Clear roles, so content keeps flowing.</h2>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">What we need from you</h3>
+      <ul>
+        <li>Accurate information about your work, services and projects</li>
+        <li>Timely review of scripts</li>
+        <li>Availability for planned shoots</li>
+        <li>Access to project sites where shoots are planned</li>
+        <li>Permission from your clients to show their homes or projects</li>
+        <li>Project photos, videos and drawings where required</li>
+        <li>Instagram and Facebook access</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Outside the standard package</h3>
+      <ul>
+        <li>Additional reels, additional shoots or extensive reshoots</li>
+        <li>Paid advertising and influencer marketing</li>
+        <li>Professional project photography or videography</li>
+        <li>Drone shoots, long-form or travel-intensive shoots</li>
+        <li>Special campaigns outside the agreed scope</li>
+      </ul>
+      <p class="note">These can be quoted separately whenever required.</p>
+    </div>
+  </div>
+  <h3>Long-term price protection</h3>
+  <p>Our pricing is reviewed periodically as team, software and production costs change. Choose a 6 or 12-month engagement at onboarding, paid 100% in advance, and the current price stays locked for the full period.</p>
+  <table>
+    <tr><th>Plan</th><th class="r">3 Months</th><th class="r">6 Months</th><th class="r">12 Months</th></tr>
+    <tr><td>Package 01 · 8 reels / month</td><td class="r">₹1,20,000</td><td class="r">₹2,40,000</td><td class="r">₹4,80,000</td></tr>
+    <tr><td>Package 02 · 13–15 reels / month</td><td class="r">₹2,10,000</td><td class="r">₹4,20,000</td><td class="r">₹8,40,000</td></tr>
+  </table>
+  <p class="note">+ GST.</p>
+  <div class="callout"><b>Priority onboarding.</b> Dosti Digital Media works with limited production bandwidth because our team is personally involved in strategy, scripting, shooting and execution for every account. Onboarding slots and pricing are confirmed on receipt of the advance payment.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>7</span></div>
+</section>
+
+<!-- 7. TERMS + ACCEPTANCE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">09 · Important Terms</p>
+  <h2>The fine print, kept simple.</h2>
+  <table>
+    <tr><td style="width:30%"><b>Duration &amp; payment</b></td><td>Minimum 3 months. 100% of the selected package + GST is payable in advance.</td></tr>
+    <tr><td><b>Script review</b></td><td>Once approved, scripts are treated as verified for production. Changes after the shoot may be treated as reshoots.</td></tr>
+    <tr><td><b>Creative execution</b></td><td>Editing, presentation, content style and publishing are executed by Dosti Digital Media based on our professional judgement.</td></tr>
+    <tr><td><b>Delays</b></td><td>Delays in information, script review, site access or shoot availability may affect the publishing schedule.</td></tr>
+    <tr><td><b>Content usage</b></td><td>Dosti Digital Media may showcase content created during the engagement in its portfolio. This does not transfer ownership of your brand or confidential information.</td></tr>
+    <tr><td><b>Platform risks</b></td><td>Dosti Digital Media is not liable for account restrictions, suspensions, data loss or algorithm changes.</td></tr>
+    <tr><td><b>Cancellation</b></td><td>Once the engagement has commenced, the advance payment is non-refundable.</td></tr>
+    <tr><td><b>Validity</b></td><td>This proposal is valid until 29 December 2026.</td></tr>
+  </table>
+  <p class="eyebrow" style="margin-top:6mm">10 · Next Steps</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Choose your package and term</b><span>Package 01 or 02, for 3, 6 or 12 months.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Advance payment</b><span>A tax invoice is issued on confirmation, and your onboarding slot is reserved on payment.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Brand meeting</b><span>We understand your work and begin scripting the first month's reels.</span></div></div>
+  </div>
+  <p style="margin-top:4mm"><b>Package:</b> ☐ 01 · 8 reels &nbsp;&nbsp; ☐ 02 · 13–15 reels &nbsp;&nbsp;&nbsp; <b>Term:</b> ☐ 3 months &nbsp; ☐ 6 months &nbsp; ☐ 12 months</p>
+  <div class="sign"><div>Ms. Aastha Desai · signature, date</div><div>For Dosti Digital Media · Siddharth Shah · signature, date</div></div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>8</span></div>
+</section>
+
+<!-- CLOSING -->
+<section class="page closing">
+  <div class="inner">
+    <p class="eyebrow">Why Dosti Digital Media?</p>
+    <p style="font-size:12pt; color:#e6e6e6; max-width:150mm">There is a difference between posting pretty interiors and creating content that makes people understand your design thinking, trust your expertise and remember the person behind the work.</p>
+    <p style="font-size:12pt; color:#fff; max-width:150mm; margin-top:6mm">At the end of these 3 months, the goal is not simply to say <b style="color:var(--brand)">"we created 24 or 45 reels."</b> The goal is for more people to:</p>
+    <div class="mantra" style="margin-top:10mm">
+      <div>SEE AASTHA DESAI.</div>
+      <div>RECOGNISE HER DESIGN STYLE.</div>
+      <div>UNDERSTAND HER DESIGN THINKING.</div>
+      <div>TRUST HER EXPERTISE.</div>
+      <div>THINK OF AASTHA WHEN THEY DREAM OF THEIR HOME.</div>
+    </div>
+  </div>
+  <div class="sig">
+    <img src="logo/logo-gold.png" alt="Dosti Digital Media">
+    <div style="text-align:right; font-size:9pt; color:#cfcfcf; line-height:1.7">Siddharth Shah · Dosti Digital Media<br>dostidigitalmedia@gmail.com · +91 74879 94655</div>
+  </div>
+</section>
+
+</body>
+</html>

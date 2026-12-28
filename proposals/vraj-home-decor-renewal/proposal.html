@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vraj Home Decor · Social Media Renewal Proposal · Dosti Digital Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#171717; --brand:#FFB700; --gold:#C89B3C; --cream:#F6F1E7; --grey:#F3F4F6; --muted:#6b6b72; --line:#E6E1D6;
+         --hfont:'DM Serif Display', Georgia, serif; --bfont:'Inter','Helvetica Neue',Arial,sans-serif; }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  html,body{ margin:0; padding:0; background:#888 }
+  body{ font-family:var(--bfont); color:var(--ink); font-size:10.5pt; line-height:1.5 }
+  .page{ width:210mm; height:297mm; background:#fff; margin:0 auto 8mm; position:relative; overflow:hidden; padding:30mm 18mm 22mm; break-after:page }
+  .page:last-child{ break-after:auto }
+  @media print{ html,body{background:#fff} .page{margin:0} }
+  .head{ position:absolute; left:18mm; right:18mm; top:10mm; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:3mm }
+  .head img{ height:9mm } .head .c{ font-size:7.5pt; color:var(--muted); text-align:right; line-height:1.45 }
+  .foot{ position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; justify-content:space-between; font-size:7.5pt; color:var(--muted); border-top:1px solid var(--line); padding-top:3mm }
+  .eyebrow{ font-size:8pt; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin:0 0 2.5mm }
+  h1,h2,h3{ margin:0; color:var(--ink); line-height:1.15 }
+  h2{ font-family:var(--hfont); font-weight:400; font-size:22pt; margin-bottom:5mm; max-width:165mm }
+  h3{ font-size:11pt; font-weight:700; margin:5mm 0 2mm }
+  p{ margin:0 0 3mm } .lead{ font-size:11.5pt; color:#2b2b2b }
+  ul{ margin:0 0 3mm; padding-left:5mm } li{ margin-bottom:1.3mm }
+  li::marker{ color:var(--gold) }
+  table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm }
+  th{ text-align:left; background:var(--ink); color:#fff; font-weight:600; padding:2.4mm 3mm }
+  th.g{ background:var(--brand); color:var(--ink) }
+  td{ padding:2.3mm 3mm; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:nth-child(even) td{ background:#FBFAF7 }
+  td.r, th.r{ text-align:right }
+  .note{ font-size:8pt; color:var(--muted) }
+  .callout{ background:var(--cream); border-left:4px solid var(--brand); padding:4mm 5mm; margin:4mm 0; border-radius:0 3mm 3mm 0 }
+  .dark{ background:var(--ink); color:#fff; border-radius:3mm; padding:5mm 6mm; margin:4mm 0 }
+  .dark b{ color:var(--brand) }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm } .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4.5mm; background:#fff }
+  .card h3{ margin-top:0 }
+  .card .k{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:1.5mm }
+  .steps{ counter-reset:s } .step{ display:grid; grid-template-columns:11mm 1fr; gap:3mm; margin-bottom:2.6mm; align-items:start }
+  .step .n{ width:11mm; height:11mm; border-radius:50%; background:var(--brand); color:var(--ink); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt }
+  .step b{ display:block } .step span{ color:#3a3a3a }
+  .chips{ display:flex; flex-wrap:wrap; gap:2mm; margin:2mm 0 4mm } .chip{ background:var(--grey); border-radius:10mm; padding:1.5mm 3.5mm; font-size:9pt }
+  /* packages */
+  .pk{ display:grid; grid-template-columns:1fr 1fr; gap:5mm; margin:4mm 0 3mm }
+  .pkg{ border:1px solid var(--line); border-radius:3mm; padding:5mm; position:relative }
+  .pkg.best{ border:2px solid var(--brand); box-shadow:0 2mm 6mm rgba(255,183,0,.18) }
+  .pkg .badge{ position:absolute; top:-3.2mm; left:5mm; background:var(--brand); color:var(--ink); font-size:7.5pt; font-weight:800; letter-spacing:.08em; padding:.8mm 2.5mm; border-radius:2mm; text-transform:uppercase }
+  .pkg .name{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase }
+  .pkg .vol{ font-family:var(--hfont); font-size:19pt; margin:1mm 0 2mm }
+  .pkg .strike{ text-decoration:line-through; color:var(--muted); font-size:10pt }
+  .pkg .price{ font-family:var(--hfont); font-size:24pt; line-height:1.1 }
+  .pkg .gst{ font-size:8.5pt; color:var(--muted); margin-bottom:3mm }
+  .pkg .meta{ font-size:9pt; border-top:1px dashed var(--line); padding-top:2.5mm }
+  .pkg .meta div{ display:flex; justify-content:space-between; margin-bottom:1mm }
+  /* cover */
+  .cover{ background:var(--ink); color:#fff; padding:0 }
+  .cover .band{ position:absolute; right:0; top:0; width:62mm; height:100%; background:var(--brand) }
+  .cover .logo{ position:absolute; left:18mm; top:18mm; width:44mm } .cover .logo img{ width:100%; display:block }
+  .cover .inner{ position:absolute; left:18mm; right:80mm; top:92mm }
+  .cover .eyebrow{ color:var(--brand) }
+  .cover h1{ font-family:var(--hfont); font-weight:400; color:#fff; font-size:40pt; line-height:1.05; margin-top:3mm }
+  .cover .sub{ font-size:13pt; color:#e9e9e9; margin-top:7mm; max-width:105mm }
+  .cover .tags{ margin-top:8mm; font-size:8.5pt; letter-spacing:.12em; color:#bdbdbd; text-transform:uppercase }
+  .cover .meta{ position:absolute; left:18mm; bottom:20mm; font-size:9.5pt; line-height:1.75; color:#e9e9e9 }
+  .cover .meta b{ color:#fff }
+  .cover .vert{ position:absolute; right:14mm; bottom:20mm; writing-mode:vertical-rl; transform:rotate(180deg); font-weight:800; letter-spacing:.3em; font-size:9pt; color:var(--ink) }
+  .fill{ background:#FFF1C2; outline:1px dashed var(--gold); padding:0 1mm }
+  .cover .fill{ background:rgba(255,183,0,.25); outline-color:var(--brand) }
+  /* closing */
+  .closing{ background:var(--ink); color:#fff; padding:0 }
+  .closing .inner{ position:absolute; left:18mm; right:18mm; top:50mm }
+  .closing .eyebrow{ color:var(--brand) }
+  .mantra div{ font-weight:800; font-size:21pt; letter-spacing:.02em; line-height:1.45 } .mantra div:nth-child(odd){ color:var(--brand) }
+  .closing .sig{ position:absolute; left:18mm; right:18mm; bottom:22mm; display:flex; justify-content:space-between; align-items:flex-end }
+  .closing .sig img{ width:40mm }
+  .sign{ display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:9mm } .sign div{ border-top:1px solid var(--ink); padding-top:2mm; font-size:9pt; color:var(--muted) }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="page cover">
+  <div class="band"></div>
+  <div class="logo"><img src="logo/logo-gold.png" alt="Dosti Digital Media"></div>
+  <div class="inner">
+    <p class="eyebrow">Social Media Renewal Proposal · Phase 2</p>
+    <h1>Vraj<br>Home Decor</h1>
+    <p class="sub">A fresh start on @vrajhomedecorofficial. Now we build consistency and recall, so every collection in your store becomes a reason to visit.</p>
+    <p class="tags">Strategy • Shooting • Creative Direction • Editing • Publishing</p>
+  </div>
+  <div class="meta">
+    Prepared for <b>Mr. Rajani Bosmiya</b>, Owner, Vraj Home Decor<br>
+    Prepared by <b>Siddharth Shah</b>, Dosti Digital Media<br>
+    Ref. DDM/2026/VHD-R1 · 8 December 2026 · Valid until 23 December 2026
+  </div>
+  <div class="vert">DOSTI DIGITAL MEDIA</div>
+</section>
+
+<!-- 1. WHERE WE ARE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">01 · Where We Are</p>
+  <h2>Thank you for the first three months. Phase 2 starts on your new official profile.</h2>
+  <p class="lead">Over the last three months, we have worked together to bring Vraj Home Decor's collection to social media through regular, shoot-first reels.</p>
+  <p>During this period, the original Instagram page was disabled by Instagram following copyright claims on certain <b>product designs</b>, such as the Salangpur Hanuman frame and Mukharvind designs. The claims related to the designs of the products, not to the video content we created.</p>
+  <p>To keep Vraj Home Decor visible, the reels were moved to the new profile <b>@vrajhomedecorofficial</b>, with minor changes wherever possible. Phase 2 is about building this new official profile with consistent content and the right product choices.</p>
+  <div class="grid3" style="margin-top:5mm">
+    <div class="card"><div class="k">Done</div><h3>Foundation</h3><p>Content style, shoot workflow and publishing rhythm are established.</p></div>
+    <div class="card"><div class="k">Now</div><h3>New profile</h3><p>@vrajhomedecorofficial is live with the reel library carried forward.</p></div>
+    <div class="card"><div class="k">Phase 2</div><h3>Recall</h3><p>Consistent content that makes people remember Vraj Home Decor.</p></div>
+  </div>
+  <div class="dark"><b>PHASE 2 GOAL:</b> build @vrajhomedecorofficial into the go-to home decor profile, featuring products that are safe to showcase.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>2</span></div>
+</section>
+
+<!-- 1B. PRODUCT SELECTION -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">02 · Product Selection Guideline</p>
+  <h2>Showcase only products that are safe to show.</h2>
+  <p>A profile can be affected by copyright claims on the products shown, even when the video itself is original. To protect the new profile, we strongly recommend the following.</p>
+  <div class="grid2" style="margin:4mm 0">
+    <div class="card" style="border-top:4px solid var(--brand)"><div class="k">Recommended to feature</div>
+      <ul><li>Products that are <b>copyright-free</b></li><li>Products that are <b>100% Vraj Home Decor's own creation</b></li><li>Generic decor: pots, artificial plants, vases, clocks, lamps, decorative artifacts and similar items with no third-party design rights</li></ul></div>
+    <div class="card" style="border-top:4px solid var(--ink)"><div class="k">Avoid featuring</div>
+      <ul><li>Products with designs, artwork or images owned by a third party</li><li>Designs that have previously received copyright claims, such as the Salangpur Hanuman frame and Mukharvind designs</li><li>Any product where the right to sell or display the design is uncertain</li></ul></div>
+  </div>
+  <h3>How product selection will work</h3>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Vraj Home Decor selects the products</b><span>Only copyright-free products or Vraj's own creations are shared for each shoot.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>We shoot and present</b><span>We create the content around the products provided.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Doubtful designs stay off camera</b><span>If there is any doubt about a design, the product is left out until Vraj Home Decor confirms it is safe to feature.</span></div></div>
+  </div>
+  <div class="callout"><b>Please note:</b> product selection and the rights to the product designs rest with Vraj Home Decor. Dosti Digital Media creates the video content but is not responsible for copyright claims, strikes or account actions arising from the designs, artwork or trademarks of the products shown.</div>
+  <h3>Help the new profile grow</h3>
+  <p>Share <b>@vrajhomedecorofficial</b> with your customers through WhatsApp, in-store display, bills and your Facebook Page, so existing followers can find the new profile quickly.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>3</span></div>
+</section>
+
+<!-- 2. PHASE 2 PLAN -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">03 · The Phase 2 Plan</p>
+  <h2>A multi-product store needs a planned mix, not random posting.</h2>
+  <p>Vraj Home Decor has many different product categories. In Phase 2, each month's 8 reels on @vrajhomedecorofficial follow a planned mix, so no category is forgotten and every reel has a clear job. All products follow the Product Selection Guideline.</p>
+  <table>
+    <tr><th style="width:42%">Monthly reel mix (8 reels)</th><th style="width:10%">Reels</th><th>Purpose</th></tr>
+    <tr><td>New arrivals &amp; trending pieces</td><td>2</td><td>Give followers a reason to keep checking back</td></tr>
+    <tr><td>Category spotlight (rotates monthly)</td><td>2</td><td>Pots &amp; plants, artifacts, clocks, wall decor and more, one category in focus each month, from approved products</td></tr>
+    <tr><td>Room styling &amp; placement ideas</td><td>1</td><td>Help viewers picture the products in their own homes</td></tr>
+    <tr><td>Gifting &amp; occasion</td><td>1</td><td>Housewarming, festivals, weddings and corporate gifting</td></tr>
+    <tr><td>Best sellers &amp; value picks</td><td>1</td><td>Showcase proven favourites and drive store visits</td></tr>
+    <tr><td>Trend or store highlight</td><td>1</td><td>Trending formats, a store walkthrough or a collection reveal</td></tr>
+  </table>
+  <p class="note">The mix is a guide. We adapt it each month to new stock, offers and what's performing best.</p>
+  <h3>Seasonal moments we will plan for</h3>
+  <div class="chips">
+    <span class="chip">Uttarayan · January</span><span class="chip">Valentine's &amp; gifting · February</span><span class="chip">Holi &amp; spring refresh · March</span>
+    <span class="chip">Wedding &amp; housewarming season · April–May</span><span class="chip">Summer home refresh · May–June</span>
+  </div>
+  <h3>Recurring series ideas</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">Series</div><p><b>"New at Vraj"</b>: a quick weekly look at the latest arrivals.</p></div>
+    <div class="card"><div class="k">Series</div><p><b>"Style this corner"</b>: one empty space styled with Vraj products.</p></div>
+    <div class="card"><div class="k">Series</div><p><b>"Gift under ₹___"</b>: ready-made gifting ideas at clear price points.</p></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>4</span></div>
+</section>
+
+<!-- 3. PACKAGE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">04 · Renewal Package</p>
+  <h2>Same 8 reels a month. Choose 3 or 6 months.</h2>
+  <div class="pk">
+    <div class="pkg">
+      <div class="name">3-Month Renewal</div>
+      <div class="vol">8 Reels / Month</div>
+      <div class="price">₹90,000</div>
+      <div class="gst">for 3 months · + GST</div>
+      <div class="meta"><div><span>Total reels</span><b>24</b></div><div><span>Monthly equivalent</span><b>₹30,000</b></div><div><span>Per reel</span><b>₹3,750</b></div><div><span>Price lock</span><b>3 months</b></div></div>
+    </div>
+    <div class="pkg best">
+      <span class="badge">Recommended · price locked</span>
+      <div class="name">6-Month Renewal</div>
+      <div class="vol">8 Reels / Month</div>
+      <div class="price">₹1,80,000</div>
+      <div class="gst">for 6 months · + GST</div>
+      <div class="meta"><div><span>Total reels</span><b>48</b></div><div><span>Monthly equivalent</span><b>₹30,000</b></div><div><span>Per reel</span><b>₹3,750</b></div><div><span>Price lock</span><b>6 months</b></div></div>
+    </div>
+  </div>
+  <table>
+    <tr><th>What's included</th><th>3 Months</th><th class="g">6 Months</th></tr>
+    <tr><td>Reels per month / total</td><td>8 / 24</td><td>8 / 48</td></tr>
+    <tr><td>Monthly content planning &amp; category rotation</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Video shooting with live creative direction</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Live hooks, talking points &amp; CTAs</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Editing, captions, keywords &amp; hashtags</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Instagram publishing + Facebook Page cross-posting</td><td>Included + complimentary</td><td>Included + complimentary</td></tr>
+    <tr><td>Seasonal &amp; festive content planning</td><td>January–March</td><td><b>January–June</b></td></tr>
+    <tr><td><b>Current price locked</b></td><td>3 months</td><td><b>6 months</b></td></tr>
+  </table>
+  <div class="callout"><b>Why 6 months?</b> Recall is built through repetition. A 6-month term covers the full festive and wedding season, gives us time to refine what works best for each category, and locks today's rate for the whole period, even if our pricing is revised.</div>
+  <p class="note">All prices are + GST. Payment terms: the full package amount + GST is payable 100% in advance, before the renewal term begins.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>5</span></div>
+</section>
+
+<!-- 4. HOW WE WORK -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">05 · How We Continue</p>
+  <h2>The same shoot-first process, now with a monthly plan.</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Monthly plan</b><span>We share the month's category focus and reel mix in advance.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Product selection</b><span>Vraj Home Decor confirms the priority products, new arrivals and offers for the shoot, copyright-free or own creations only.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Shoot with live direction</b><span>We decide the hook, angle, flow and CTA for each product on set.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Edit + publish</b><span>We edit, optimise and publish, generally within about 5 working days after the completed shoot.</span></div></div>
+  </div>
+  <div class="grid2" style="margin-top:3mm">
+    <div>
+      <h3>What we need from Vraj Home Decor</h3>
+      <ul>
+        <li>Shoot-ready products that are copyright-free or Vraj's own creation</li>
+        <li>Timely selection of priority categories</li>
+        <li>Accurate product details, prices and offers</li>
+        <li>Advance notice of new arrivals, festive offers or campaigns</li>
+        <li>Timely availability for scheduled shoots</li>
+        <li>Continued access to @vrajhomedecorofficial</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Outside the standard package</h3>
+      <ul>
+        <li>Additional reels, special shoots or extensive reshoots</li>
+        <li>Paid advertising, boosting and influencer marketing</li>
+        <li>Professional catalogue or product photography</li>
+        <li>Drone shoots, long-form or travel-intensive shoots</li>
+        <li>Special campaign productions outside the agreed scope</li>
+      </ul>
+      <p class="note">These can be quoted separately whenever required.</p>
+    </div>
+  </div>
+  <div class="callout"><b>Continuity.</b> Dosti Digital Media works with limited production bandwidth. Confirming the renewal before the current term ends keeps your shoot slots and publishing rhythm running without a gap.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>6</span></div>
+</section>
+
+<!-- 5. TERMS + ACCEPTANCE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">06 · Important Terms</p>
+  <h2>The fine print, kept simple.</h2>
+  <table>
+    <tr><td style="width:34%"><b>Duration &amp; payment</b></td><td>3 or 6 months as selected; the rate stays fixed for the full term. 100% of the package amount + GST is payable in advance.</td></tr>
+        <tr><td><b>Creative execution</b></td><td>Editing, presentation, content style and publishing are executed by Dosti Digital Media based on our professional judgement.</td></tr>
+    <tr><td><b>Delays</b></td><td>Delays in products, information, access, factual confirmation or shoot availability may affect the publishing schedule.</td></tr>
+    <tr><td><b>Content usage</b></td><td>Dosti Digital Media may showcase content created during the engagement in its portfolio. This does not transfer ownership of Vraj Home Decor's trademarks or brand assets.</td></tr>
+    <tr><td><b>Product copyright</b></td><td>Product selection and the rights to product designs, artwork and trademarks rest with Vraj Home Decor. Dosti Digital Media is not responsible for copyright claims, strikes, restrictions or account actions arising from the products shown.</td></tr>
+    <tr><td><b>Platform dependency</b></td><td>Dosti Digital Media is not responsible for platform outages, restrictions, suspensions, data loss or algorithm changes.</td></tr>
+    <tr><td><b>Cancellation</b></td><td>Once the renewal term has commenced, the advance payment is non-refundable.</td></tr>
+    <tr><td><b>Validity</b></td><td>This renewal proposal is valid until 23 December 2026.</td></tr>
+  </table>
+  <p class="eyebrow" style="margin-top:6mm">07 · Next Steps</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Choose your term</b><span>3 months (₹90,000 + GST) or 6 months (₹1,80,000 + GST).</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Advance payment</b><span>A tax invoice is issued on confirmation. The renewal starts on payment, with no break in your content.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Phase 2 planning</b><span>We share the first month's category focus and schedule the next shoot.</span></div></div>
+  </div>
+  <p style="margin-top:5mm"><b>Selected term:</b> ☐ 3 months · ₹90,000 + GST &nbsp;&nbsp;&nbsp; ☐ 6 months · ₹1,80,000 + GST</p>
+  <div class="sign"><div>For Vraj Home Decor · Mr. Rajani Bosmiya · signature, date</div><div>For Dosti Digital Media · Siddharth Shah · signature, date</div></div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Social Media Strategy • Content Production • Organic Growth</span><span>7</span></div>
+</section>
+
+<!-- CLOSING -->
+<section class="page closing">
+  <div class="inner">
+    <p class="eyebrow">Phase 2, together</p>
+    <p style="font-size:12pt; color:#e6e6e6; max-width:150mm">You know your products. We know how to make people stop, watch and remember them. Over the last three months that partnership built the foundation. On @vrajhomedecorofficial, the next phase turns it into recall.</p>
+    <p style="font-size:12pt; color:#fff; max-width:150mm; margin-top:6mm"><b style="color:var(--brand)">Your collection + our consistency</b> = a brand people think of first.</p>
+    <p class="eyebrow" style="margin-top:16mm">The outcome we're working toward</p>
+    <div class="mantra">
+      <div>SEE VRAJ HOME DECOR.</div>
+      <div>DISCOVER THE COLLECTION.</div>
+      <div>COME BACK FOR WHAT'S NEW.</div>
+      <div>REMEMBER THE BRAND.</div>
+      <div>THINK VRAJ WHEN THEY THINK HOME DECOR.</div>
+    </div>
+  </div>
+  <div class="sig">
+    <img src="logo/logo-gold.png" alt="Dosti Digital Media">
+    <div style="text-align:right; font-size:9pt; color:#cfcfcf; line-height:1.7">Siddharth Shah · Dosti Digital Media<br>dostidigitalmedia@gmail.com · +91 74879 94655</div>
+  </div>
+</section>
+
+</body>
+</html>

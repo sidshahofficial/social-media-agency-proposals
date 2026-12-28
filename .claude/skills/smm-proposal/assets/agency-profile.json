@@ -1,0 +1,133 @@
+{
+  "_note": "Dosti Digital Media house profile. Pulled from the agency's own proposals (Aug 2026). The skill reads this before every proposal. Do not show previous clients' results: proposals are sent after a discussion with the client.",
+  "agency": {
+    "name": "Dosti Digital Media",
+    "tagline": "Building Brands. Creating Connections.",
+    "service_line": "Personal Branding • Social Media Strategy • Content Production • Organic Growth",
+    "logo": {
+      "gold_transparent": "assets/logo/logo-gold.png",
+      "black_transparent": "assets/logo/logo-black.png",
+      "white_transparent": "assets/logo/logo-white.png",
+      "on_black": "assets/logo/logo-on-black.png",
+      "original": "assets/logo/original.webp",
+      "usage": "Gold on black for covers; black version on white pages. Source: user upload (Instagram logo), 1024px."
+    },
+    "colors": {
+      "ink": "#171717",
+      "brand_gold": "#FFB700",
+      "gold_text_on_white": "#C89B3C",
+      "cream": "#F6F1E7",
+      "grey": "#F3F4F6",
+      "_note": "#FFB700 is the logo colour; use it on black. On white use #C89B3C for text (contrast)."
+    },
+    "fonts": {
+      "heading": "DM Serif Display",
+      "body": "Inter"
+    },
+    "contact": {
+      "email": "dostidigitalmedia@gmail.com",
+      "phone": "+91 74879 94655",
+      "website": null,
+      "address": "Ahmedabad, Gujarat (confirm)",
+      "person": "Siddharth Shah"
+    },
+    "tax": {
+      "type": "GST",
+      "rate_percent": 18,
+      "gstin": null
+    },
+    "currency": "INR",
+    "locale": "en-IN",
+    "languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ]
+  },
+  "offers": {
+    "personal_branding_scripted": {
+      "for": "Founders and experts: real estate, finance, architecture, doctors, consultants",
+      "flow": "Brand meeting → research → scripts (~7 working days) → client verifies facts → shoot → edit → go-live ~5 working days after shoot",
+      "includes": [
+        "Strategy & content planning",
+        "Research & topic selection",
+        "Script writing",
+        "Shooting & on-camera direction",
+        "Editing with subtitles, graphics, sound",
+        "SEO/keyword captions & hashtags",
+        "Instagram publishing",
+        "Facebook Page cross-posting (complimentary)"
+      ]
+    },
+    "brand_product_shoot_first": {
+      "for": "Product/retail brands with changing stock: home decor, fashion, jewellery, F&B, showrooms",
+      "flow": "Client picks priority products → live creative direction (hook, angle, CTA decided on set) → shoot → edit & publish. No scripting cycle.",
+      "includes": [
+        "Monthly content direction",
+        "Video shooting with live direction",
+        "Live hook + CTA",
+        "Editing, captions, keywords/hashtags, publishing"
+      ]
+    }
+  },
+  "pricing_history": {
+    "_note": "Prices vary by brand and person. Use these as anchors, not fixed rates. All + 18% GST. 3-month minimum, 100% advance.",
+    "personal_branding_real_estate_finance_2026_08": {
+      "8_reels_3m": 110000,
+      "15_reels_3m": 180000,
+      "clients": [
+        "R&B Infra",
+        "Akash Tomar",
+        "Kesari Financial Services"
+      ]
+    },
+    "personal_branding_architect": {
+      "8_reels_monthly": 45000,
+      "8_reels_3m": 135000,
+      "agreed_after_discount": 121000,
+      "15_reels_monthly": 80000,
+      "15_reels_3m": 240000
+    },
+    "brand_product_home_decor_2026_08": {
+      "8_reels_3m": 90000,
+      "15_reels_3m": 150000
+    },
+    "price_lock": "6 and 12 months at the same monthly rate (paid 100% in advance) lock the price against future revisions",
+    "brand_product_furniture_2026_12": {
+      "client": "Gautam Furniture",
+      "8_reels_3m": 120000,
+      "15_reels_3m_standard": 210000,
+      "15_reels_3m_special": 180000
+    },
+    "vraj_home_decor_renewal_2026_12": {
+      "8_reels_3m": 90000,
+      "8_reels_6m": 180000,
+      "note": "Renewal after first 3 months; same rate as the original Essential package"
+    },
+    "personal_branding_interior_designer_2026_12": {
+      "client": "Aastha Desai",
+      "8_reels_monthly": 40000,
+      "8_reels_3m": 120000,
+      "13_15_reels_monthly": 70000,
+      "13_15_reels_3m": 210000
+    },
+    "restaurant_achija_2026_12": {
+      "8_reels_monthly": 30000,
+      "12_reels_monthly": 50000,
+      "15_reels_monthly": 70000,
+      "note": "8 = branding only; 12 = growth focus + commitment; 15 = growth + 2 franchise reels per 3 months + commitment"
+    }
+  },
+  "terms": {
+    "minimum_term_months": 3,
+    "payment": "100% advance for the selected term + GST, before onboarding",
+    "validity_days": 15,
+    "script_turnaround_working_days": 7,
+    "go_live_after_shoot_working_days": 5,
+    "organic_growth_commitment": "Total organic reach AND views in the 3-month term exceed the preceding 3 months; otherwise 1 extra month at no professional fee (same reel volume). Excludes paid or boosted traffic. Void if the client delays, deletes or archives content, or changes the strategy without agreement.",
+    "refund": "Payments made are non-refundable.",
+    "portfolio_rights": "Agency may showcase content created; no transfer of the client's trademarks or confidential information"
+  },
+  "case_studies": [],
+  "_case_studies_policy": "Do NOT include previous clients' results in proposals (agency decision)."
+}
