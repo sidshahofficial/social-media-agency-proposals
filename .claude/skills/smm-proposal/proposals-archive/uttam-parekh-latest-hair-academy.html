@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Uttam Parekh · Personal Branding Proposal · Dosti Digital Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#171717; --brand:#FFB700; --gold:#C89B3C; --cream:#F6F1E7; --grey:#F3F4F6; --muted:#6b6b72; --line:#E6E1D6;
+         --hfont:'DM Serif Display', Georgia, serif; --bfont:'Inter','Helvetica Neue',Arial,sans-serif; }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  html,body{ margin:0; padding:0; background:#888 }
+  body{ font-family:var(--bfont); color:var(--ink); font-size:10.5pt; line-height:1.5 }
+  .page{ width:210mm; height:297mm; background:#fff; margin:0 auto 8mm; position:relative; overflow:hidden; padding:30mm 18mm 22mm; break-after:page }
+  .page:last-child{ break-after:auto }
+  @media print{ html,body{background:#fff} .page{margin:0} }
+  .head{ position:absolute; left:18mm; right:18mm; top:10mm; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:3mm }
+  .head img{ height:9mm } .head .c{ font-size:7.5pt; color:var(--muted); text-align:right; line-height:1.45 }
+  .foot{ position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; justify-content:space-between; font-size:7.5pt; color:var(--muted); border-top:1px solid var(--line); padding-top:3mm }
+  .eyebrow{ font-size:8pt; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin:0 0 2.5mm }
+  h1,h2,h3{ margin:0; color:var(--ink); line-height:1.15 }
+  h2{ font-family:var(--hfont); font-weight:400; font-size:22pt; margin-bottom:5mm; max-width:165mm }
+  h3{ font-size:11pt; font-weight:700; margin:5mm 0 2mm }
+  p{ margin:0 0 3mm } .lead{ font-size:11.5pt; color:#2b2b2b }
+  ul{ margin:0 0 3mm; padding-left:5mm } li{ margin-bottom:1.3mm }
+  li::marker{ color:var(--gold) }
+  table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm }
+  th{ text-align:left; background:var(--ink); color:#fff; font-weight:600; padding:2.4mm 3mm }
+  th.g{ background:var(--brand); color:var(--ink) }
+  td{ padding:2.3mm 3mm; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:nth-child(even) td{ background:#FBFAF7 }
+  td.r, th.r{ text-align:right }
+  .note{ font-size:8pt; color:var(--muted) }
+  .callout{ background:var(--cream); border-left:4px solid var(--brand); padding:4mm 5mm; margin:4mm 0; border-radius:0 3mm 3mm 0 }
+  .dark{ background:var(--ink); color:#fff; border-radius:3mm; padding:5mm 6mm; margin:4mm 0 }
+  .dark b{ color:var(--brand) }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm } .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4.5mm; background:#fff }
+  .card h3{ margin-top:0 }
+  .card .k{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:1.5mm }
+  .steps{ counter-reset:s } .step{ display:grid; grid-template-columns:11mm 1fr; gap:3mm; margin-bottom:2.6mm; align-items:start }
+  .step .n{ width:11mm; height:11mm; border-radius:50%; background:var(--brand); color:var(--ink); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt }
+  .step b{ display:block } .step span{ color:#3a3a3a }
+  .chips{ display:flex; flex-wrap:wrap; gap:2mm; margin:2mm 0 4mm } .chip{ background:var(--grey); border-radius:10mm; padding:1.5mm 3.5mm; font-size:9pt }
+  /* packages */
+  .pk{ display:grid; grid-template-columns:1fr 1fr; gap:5mm; margin:4mm 0 3mm }
+  .pkg{ border:1px solid var(--line); border-radius:3mm; padding:5mm; position:relative }
+  .pkg.best{ border:2px solid var(--brand); box-shadow:0 2mm 6mm rgba(255,183,0,.18) }
+  .pkg .badge{ position:absolute; top:-3.2mm; left:5mm; background:var(--brand); color:var(--ink); font-size:7.5pt; font-weight:800; letter-spacing:.08em; padding:.8mm 2.5mm; border-radius:2mm; text-transform:uppercase }
+  .pkg .name{ font-size:8pt; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase }
+  .pkg .vol{ font-family:var(--hfont); font-size:19pt; margin:1mm 0 2mm }
+  .pkg .strike{ text-decoration:line-through; color:var(--muted); font-size:10pt }
+  .pkg .price{ font-family:var(--hfont); font-size:24pt; line-height:1.1 }
+  .pkg .gst{ font-size:8.5pt; color:var(--muted); margin-bottom:3mm }
+  .pkg .meta{ font-size:9pt; border-top:1px dashed var(--line); padding-top:2.5mm }
+  .pkg .meta div{ display:flex; justify-content:space-between; margin-bottom:1mm }
+  /* cover */
+  .cover{ background:var(--ink); color:#fff; padding:0 }
+  .cover .band{ position:absolute; right:0; top:0; width:62mm; height:100%; background:var(--brand) }
+  .cover .logo{ position:absolute; left:18mm; top:18mm; width:44mm } .cover .logo img{ width:100%; display:block }
+  .cover .inner{ position:absolute; left:18mm; right:80mm; top:92mm }
+  .cover .eyebrow{ color:var(--brand) }
+  .cover h1{ font-family:var(--hfont); font-weight:400; color:#fff; font-size:40pt; line-height:1.05; margin-top:3mm }
+  .cover .sub{ font-size:13pt; color:#e9e9e9; margin-top:7mm; max-width:105mm }
+  .cover .tags{ margin-top:8mm; font-size:8.5pt; letter-spacing:.12em; color:#bdbdbd; text-transform:uppercase }
+  .cover .meta{ position:absolute; left:18mm; bottom:20mm; font-size:9.5pt; line-height:1.75; color:#e9e9e9 }
+  .cover .meta b{ color:#fff }
+  .cover .vert{ position:absolute; right:14mm; bottom:20mm; writing-mode:vertical-rl; transform:rotate(180deg); font-weight:800; letter-spacing:.3em; font-size:9pt; color:var(--ink) }
+  .fill{ background:#FFF1C2; outline:1px dashed var(--gold); padding:0 1mm }
+  .cover .fill{ background:rgba(255,183,0,.25); outline-color:var(--brand) }
+  /* closing */
+  .closing{ background:var(--ink); color:#fff; padding:0 }
+  .closing .inner{ position:absolute; left:18mm; right:18mm; top:50mm }
+  .closing .eyebrow{ color:var(--brand) }
+  .mantra div{ font-weight:800; font-size:21pt; letter-spacing:.02em; line-height:1.45 } .mantra div:nth-child(odd){ color:var(--brand) }
+  .closing .sig{ position:absolute; left:18mm; right:18mm; bottom:22mm; display:flex; justify-content:space-between; align-items:flex-end }
+  .closing .sig img{ width:40mm }
+  .sign{ display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:9mm } .sign div{ border-top:1px solid var(--ink); padding-top:2mm; font-size:9pt; color:var(--muted) }
+</style>
+</head>
+<body>
+<style>
+  .pk3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin:5mm 0 4mm }
+  .pk3 .pkg{ padding:5mm 4mm }
+  .pk3 .vol{ font-size:15pt } .pk3 .price{ font-size:19pt } .pk3 .gst{ font-size:8pt }
+  .pk3 .meta{ font-size:8.6pt }
+  table.cmp td, table.cmp th{ font-size:9pt; padding:2mm 2.6mm }
+</style>
+
+<!-- COVER -->
+<section class="page cover">
+  <div class="band"></div>
+  <div class="logo"><img src="logo/logo-gold.png" alt="Dosti Digital Media"></div>
+  <div class="inner">
+    <p class="eyebrow">Personal Branding &amp; Social Media Growth Proposal</p>
+    <h1>Uttam<br>Parekh</h1>
+    <p class="sub">Building the trusted mentor behind Latest Hair Academy.</p>
+    <p class="tags">Strategy • Scripting • Shooting • Editing • Publishing • Organic Growth</p>
+  </div>
+  <div class="meta">
+    Prepared for <b>Mr. Uttam Parekh</b>, Founder, Latest Salon &amp; Latest Hair Academy<br>
+    Prepared by <b>Siddharth Shah</b>, Dosti Digital Media<br>
+    Ref. DDM/2026/UP-01 · 30 December 2026 · Valid until 14 January 2027
+  </div>
+  <div class="vert">DOSTI DIGITAL MEDIA</div>
+</section>
+
+<!-- 1. OPPORTUNITY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">01 · The Opportunity</p>
+  <h2>Students don't just choose an academy. They choose the mentor behind it.</h2>
+  <p class="lead">Someone deciding to build a career in hairdressing wants to know who will train them, what they will learn and whether that person truly knows the craft. Before they walk into an academy, they look for that answer on Instagram.</p>
+  <p>Mr. Uttam Parekh already has what builds that trust: years of hands-on experience running Latest Salon, real client transformations and the knowledge to train the next generation at Latest Hair Academy. Our objective is to turn this experience into a strong personal brand, so aspiring stylists recognise him, learn from him and choose Latest Hair Academy to start their career.</p>
+  <h3>Objectives</h3>
+  <ul>
+    <li><b>Personal brand:</b> establish Uttam Parekh as a recognised, credible voice in the hair industry</li>
+    <li><b>Academy focus:</b> build awareness of Latest Hair Academy, its training and its students</li>
+    <li><b>Authority:</b> show his expertise through techniques, education and real work</li>
+    <li><b>Trust:</b> let aspiring students see how he teaches and what they can achieve</li>
+    <li><b>Enrolment interest:</b> make it natural for interested students to enquire about courses</li>
+  </ul>
+  <h3>Three profiles, one story</h3>
+  <div class="grid3">
+    <div class="card" style="border-top:4px solid var(--brand)"><div class="k">Primary</div><h3>Uttam Parekh</h3><p>Personal brand and the main platform for Latest Hair Academy content.</p></div>
+    <div class="card"><div class="k">Supporting</div><h3>Latest Salon</h3><p>Salon work and transformations that prove the expertise behind the training.</p></div>
+    <div class="card"><div class="k">Supporting</div><h3>Deep Parekh</h3><p>The next generation, carrying the family's craft forward.</p></div>
+  </div>
+  <p class="note" style="margin-top:3mm">Reels are published on Mr. Uttam Parekh's profile. Where relevant, they can be shared as Instagram collaborations with the Latest Salon and Deep Parekh profiles to reach their audiences too.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>2</span></div>
+</section>
+
+<!-- 2. CONTENT STRATEGY -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">02 · Content Strategy</p>
+  <h2>Five content pillars that lead to Latest Hair Academy.</h2>
+  <table>
+    <tr><th style="width:28%">Pillar</th><th>What it covers</th><th style="width:20%">Builds</th></tr>
+    <tr><td><b>Hair Education</b></td><td>Cutting, colouring and styling techniques, common mistakes, pro tips and quick demos</td><td>Reach &amp; authority</td></tr>
+    <tr><td><b>Academy &amp; Students</b></td><td>Classes in action, student work, practical training, milestones and student experiences</td><td>Enrolment interest</td></tr>
+    <tr><td><b>Career in Hair</b></td><td>What it takes to become a professional stylist, skills, opportunities and the path from student to professional</td><td>Aspiration</td></tr>
+    <tr><td><b>Uttam's Journey</b></td><td>His story, experience, opinions, mentorship and lessons from years in the industry</td><td>Personal connection</td></tr>
+    <tr><td><b>Salon &amp; Legacy</b></td><td>Transformations at Latest Salon, behind the scenes, and the father-son story with Deep Parekh</td><td>Proof &amp; credibility</td></tr>
+  </table>
+  <h3>How the content will evolve over 3 months</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">Month 1</div><h3>The expert</h3><p>Education-led reels that establish Uttam Parekh as a hair expert and build reach.</p></div>
+    <div class="card"><div class="k">Month 2</div><h3>The mentor</h3><p>Academy, students and training, so viewers see how he teaches.</p></div>
+    <div class="card"><div class="k">Month 3</div><h3>The academy</h3><p>Career stories, results and clear CTAs that invite course enquiries.</p></div>
+  </div>
+  <p class="note" style="margin-top:4mm">Every reel is structured with a strong hook, audience-retention elements and an appropriate CTA. Content language is finalised during the brand meeting.</p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>3</span></div>
+</section>
+
+<!-- 3. SAMPLE REELS + PRODUCTION -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">03 · Sample Reel Ideas</p>
+  <h2>Content that makes aspiring stylists stop, learn and enquire.</h2>
+  <table>
+    <tr><th style="width:58%">Opening hook</th><th>Pillar</th></tr>
+    <tr><td>"The one cutting mistake almost every beginner makes."</td><td>Hair Education</td></tr>
+    <tr><td>"Watch a student's first haircut, and then her latest."</td><td>Academy &amp; Students</td></tr>
+    <tr><td>"Want to become a hairstylist? Start here."</td><td>Career in Hair</td></tr>
+    <tr><td>"What years behind the chair have taught me."</td><td>Uttam's Journey</td></tr>
+    <tr><td>"Father and son, one craft."</td><td>Salon &amp; Legacy</td></tr>
+    <tr><td>"A day at Latest Hair Academy."</td><td>Academy &amp; Students</td></tr>
+  </table>
+  <p class="note">Indicative ideas. Final topics are planned with you after the brand meeting.</p>
+  <p class="eyebrow" style="margin-top:6mm">04 · What We Handle</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Strategy &amp; planning</b><span>Content direction, monthly topic planning and research around your expertise and the academy.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Script writing</b><span>Scripts with strong hooks, simple explanations and natural on-camera delivery in your style.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Shooting &amp; direction</b><span>Professional shooting at the academy and salon, with guidance on delivery, hooks and CTAs.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Editing</b><span>Subtitles, graphics, text animation, sound synchronisation and final optimisation.</span></div></div>
+    <div class="step"><div class="n">5</div><div><b>Publishing &amp; optimisation</b><span>Instagram publishing with keyword-focused captions and hashtags; Facebook Page cross-posting as a complimentary benefit.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>4</span></div>
+</section>
+
+<!-- 4. PACKAGES -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">05 · Package Options</p>
+  <h2>Same strategy and production. Choose your pace.</h2>
+  <div class="pk3">
+    <div class="pkg">
+      <div class="name">Package 01 · Essential</div>
+      <div class="vol">8 Reels / Month</div>
+      <div class="price">₹60,000</div>
+      <div class="gst">per month · + GST</div>
+      <div class="meta"><div><span>3 months</span><b>₹1,80,000</b></div><div><span>Total reels</span><b>24</b></div><div><span>Per reel</span><b>₹7,500</b></div><div><span>Growth commitment</span><b>No</b></div></div>
+    </div>
+    <div class="pkg">
+      <div class="name">Package 02 · Growth</div>
+      <div class="vol">10 Reels / Month</div>
+      <div class="price">₹70,000</div>
+      <div class="gst">per month · + GST</div>
+      <div class="meta"><div><span>3 months</span><b>₹2,10,000</b></div><div><span>Total reels</span><b>30</b></div><div><span>Per reel</span><b>₹7,000</b></div><div><span>Growth commitment</span><b>No</b></div></div>
+    </div>
+    <div class="pkg best">
+      <span class="badge">Best value</span>
+      <div class="name">Package 03 · Growth Plus</div>
+      <div class="vol">13–15 Reels / Month</div>
+      <div class="price">₹90,000</div>
+      <div class="gst">per month · + GST</div>
+      <div class="meta"><div><span>3 months</span><b>₹2,70,000</b></div><div><span>Total reels</span><b>40–45</b></div><div><span>Per reel</span><b>from ₹6,000</b></div><div><span>Growth commitment</span><b>Yes</b></div></div>
+    </div>
+  </div>
+  <table class="cmp">
+    <tr><th>What's included</th><th>01 · Essential</th><th>02 · Growth</th><th class="g">03 · Growth Plus</th></tr>
+    <tr><td>Reels per month / 3 months</td><td>8 / 24</td><td>10 / 30</td><td>13–15 / 40–45</td></tr>
+    <tr><td>Strategy, research &amp; monthly planning</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Script writing</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Shooting &amp; on-camera direction</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Editing with subtitles, graphics &amp; sound</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td>Instagram publishing + Facebook cross-posting</td><td>Included</td><td>Included</td><td>Included</td></tr>
+    <tr><td><b>3-Month Organic Growth Commitment</b></td><td>Not included</td><td>Not included</td><td><b>Included</b></td></tr>
+  </table>
+  <p class="note">All prices are + GST. Minimum duration: 3 months. The full 3-month amount + GST is payable 100% in advance. <b>Payments made are non-refundable.</b></p>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>5</span></div>
+</section>
+
+<!-- 5. COMMITMENT + ONBOARDING -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">06 · 3-Month Organic Growth Commitment · Package 03</p>
+  <h2>With Package 03, we put our commitment in writing.</h2>
+  <div class="dark">
+    <p style="margin-bottom:2.5mm"><b>OUR COMMITMENT:</b> with Package 03, the total organic Reach and total organic Views of Mr. Uttam Parekh's Instagram profile during the 3-month engagement will each be higher than in the immediately preceding 3 months.</p>
+    <p style="margin:0"><b>IF WE DON'T ACHIEVE IT:</b> Dosti Digital Media will provide 1 additional month of service at no professional fee, with the same number of reels per month as Package 03.</p>
+  </div>
+  <ul>
+    <li><b>Applies to:</b> Package 03 only, measured on Mr. Uttam Parekh's profile. Packages 01 and 02 do not include this commitment.</li>
+    <li><b>How it's measured:</b> the previous 3 months of Instagram analytics are recorded as the baseline before we start and compared with the 3-month organic performance at the end.</li>
+    <li><b>Organic only:</b> paid advertising, boosted posts or purchased traffic are excluded.</li>
+    <li><b>What it covers:</b> overall organic Reach and Views. It does not guarantee followers, the virality of individual reels, enquiries, admissions or revenue.</li>
+    <li><b>Conditions:</b> applies provided there are no material client-side delays, deletion or archiving of published content, or unagreed changes to the content strategy.</li>
+  </ul>
+  <p class="eyebrow" style="margin-top:6mm">07 · Onboarding &amp; Execution</p>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><div><b>Payment</b><span>100% of the selected package + GST is paid in advance. The engagement begins on receipt.</span></div></div>
+    <div class="step"><div class="n">02</div><div><b>Brand understanding meeting</b><span>Your journey, the academy's courses, target students, salon work and frequently asked questions.</span></div></div>
+    <div class="step"><div class="n">03</div><div><b>Scripting · approx. 7 working days</b><span>Our script writer researches, structures and prepares the scripts.</span></div></div>
+    <div class="step"><div class="n">04</div><div><b>Your review</b><span>Scripts are shared with you to check facts and course details before shooting.</span></div></div>
+    <div class="step"><div class="n">05</div><div><b>Shooting</b><span>We guide presentation, delivery, hooks, CTAs and reasonable retakes.</span></div></div>
+    <div class="step"><div class="n">06</div><div><b>Editing &amp; go-live</b><span>The first reels go live within approximately 5 working days after the completed shoot.</span></div></div>
+  </div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>6</span></div>
+</section>
+
+<!-- 6. WORKING TOGETHER -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">08 · Working Together</p>
+  <h2>Clear roles, so content keeps flowing.</h2>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">What we need from you</h3>
+      <ul>
+        <li>Accurate information about the academy, courses and salon</li>
+        <li>Timely review of scripts</li>
+        <li>Availability for planned shoots at the academy and salon</li>
+        <li>Consent from students and clients who appear on camera</li>
+        <li>Photos and videos of past work where required</li>
+        <li>Instagram access, and collaboration approval from the Latest Salon and Deep Parekh profiles where used</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Outside the standard package</h3>
+      <ul>
+        <li>Additional reels, additional shoots or reshoots</li>
+        <li>Paid advertising and influencer marketing</li>
+        <li>Separate content for the Latest Salon or Deep Parekh profiles</li>
+        <li>Event, seminar or workshop coverage</li>
+        <li>Long-form or travel-intensive shoots</li>
+      </ul>
+      <p class="note">These can be quoted separately whenever required.</p>
+    </div>
+  </div>
+  <h3>Long-term price protection</h3>
+  <p>Choose a 6 or 12-month engagement at onboarding, paid 100% in advance, and the current price stays locked for the full period.</p>
+  <table>
+    <tr><th>Package</th><th class="r">3 Months</th><th class="r">6 Months</th><th class="r">12 Months</th></tr>
+    <tr><td>01 · Essential · 8 reels / month</td><td class="r">₹1,80,000</td><td class="r">₹3,60,000</td><td class="r">₹7,20,000</td></tr>
+    <tr><td>02 · Growth · 10 reels / month</td><td class="r">₹2,10,000</td><td class="r">₹4,20,000</td><td class="r">₹8,40,000</td></tr>
+    <tr><td>03 · Growth Plus · 13–15 reels / month</td><td class="r">₹2,70,000</td><td class="r">₹5,40,000</td><td class="r">₹10,80,000</td></tr>
+  </table>
+  <p class="note">+ GST.</p>
+  <div class="callout"><b>Priority onboarding.</b> Dosti Digital Media works with limited production bandwidth because our team is personally involved in strategy, scripting, shooting and execution for every account. Onboarding slots and pricing are confirmed on receipt of the advance payment.</div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>7</span></div>
+</section>
+
+<!-- 7. TERMS + ACCEPTANCE -->
+<section class="page">
+  <div class="head"><img src="logo/logo-black.png" alt=""><div class="c">dostidigitalmedia@gmail.com<br>+91 74879 94655</div></div>
+  <p class="eyebrow">09 · Important Terms</p>
+  <h2>The fine print, kept simple.</h2>
+  <table>
+    <tr><td style="width:30%"><b>Duration &amp; payment</b></td><td>Minimum 3 months. 100% of the selected package + GST is payable in advance.</td></tr>
+    <tr><td><b>No refunds</b></td><td><b>Payments made are non-refundable.</b></td></tr>
+    <tr><td><b>Script review</b></td><td>Once approved, scripts are treated as verified for production. Changes after the shoot may be treated as reshoots.</td></tr>
+    <tr><td><b>Academy information</b></td><td>Course details, fees, certifications and any claims about the academy shown in content are provided and verified by you.</td></tr>
+    <tr><td><b>Creative execution</b></td><td>Editing, presentation, content style and publishing are executed by Dosti Digital Media based on our professional judgement.</td></tr>
+    <tr><td><b>Delays</b></td><td>Delays in information, script review or shoot availability may affect the publishing schedule.</td></tr>
+    <tr><td><b>Content usage</b></td><td>Dosti Digital Media may showcase content created during the engagement in its portfolio. This does not transfer ownership of your brands.</td></tr>
+    <tr><td><b>Platform risks</b></td><td>Dosti Digital Media is not liable for account restrictions, suspensions, data loss or algorithm changes.</td></tr>
+    <tr><td><b>Validity</b></td><td>This proposal is valid until 14 January 2027.</td></tr>
+  </table>
+  <p class="eyebrow" style="margin-top:5mm">10 · Next Steps</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Choose your package and term</b><span>Package 01, 02 or 03, for 3, 6 or 12 months.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Advance payment</b><span>A tax invoice is issued on confirmation, and your onboarding slot is reserved on payment.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Brand meeting</b><span>We understand your journey and the academy, then begin scripting the first month's reels.</span></div></div>
+  </div>
+  <p style="margin-top:3mm"><b>Package:</b> ☐ 01 · 8 reels &nbsp; ☐ 02 · 10 reels &nbsp; ☐ 03 · 13–15 reels &nbsp;&nbsp; <b>Term:</b> ☐ 3 &nbsp; ☐ 6 &nbsp; ☐ 12 months</p>
+  <div class="sign"><div>Mr. Uttam Parekh · signature, date</div><div>For Dosti Digital Media · Siddharth Shah · signature, date</div></div>
+  <div class="foot"><span>DOSTI DIGITAL MEDIA | Personal Branding • Content Production • Organic Growth</span><span>8</span></div>
+</section>
+
+<!-- CLOSING -->
+<section class="page closing">
+  <div class="inner">
+    <p class="eyebrow">Why Dosti Digital Media?</p>
+    <p style="font-size:12pt; color:#e6e6e6; max-width:150mm">There is a difference between posting hair transformations and creating content that makes aspiring stylists understand your expertise, trust your training and remember the mentor behind the academy.</p>
+    <p style="font-size:12pt; color:#fff; max-width:150mm; margin-top:6mm">At the end of these 3 months, the goal is not simply to say <b style="color:var(--brand)">"we created 24 or 45 reels."</b> The goal is for more people to:</p>
+    <div class="mantra" style="margin-top:10mm">
+      <div>SEE UTTAM PAREKH.</div>
+      <div>LEARN FROM HIS EXPERTISE.</div>
+      <div>TRUST HIS TRAINING.</div>
+      <div>CHOOSE LATEST HAIR ACADEMY.</div>
+      <div>THINK OF UTTAM PAREKH WHEN THEY THINK OF A CAREER IN HAIR.</div>
+    </div>
+  </div>
+  <div class="sig">
+    <img src="logo/logo-gold.png" alt="Dosti Digital Media">
+    <div style="text-align:right; font-size:9pt; color:#cfcfcf; line-height:1.7">Siddharth Shah · Dosti Digital Media<br>dostidigitalmedia@gmail.com · +91 74879 94655</div>
+  </div>
+</section>
+
+</body>
+</html>
