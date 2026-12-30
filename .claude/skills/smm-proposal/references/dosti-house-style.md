@@ -56,13 +56,16 @@ These proposals are already sent and final. Never edit or redo them; they are re
 - 2026-12-14 · Aastha Desai (interior designer) · personal branding, scripted · Package 01: 8 reels ₹40,000/month = ₹1,20,000 for 3 months · Package 02: 13–15 reels ₹70,000/month = ₹2,10,000 for 3 months (no discount) · Growth Commitment with Package 02 only · price lock 6/12 months at the same rate · `/home/user/proposals/aastha-desai/`
 - 2026-12-24 · Achija Gujarati Thal (restaurant, fixed unlimited thali) · product/shoot-first, NOT personal branding · 3 packages per month + GST: 01 Brand Presence 8 reels ₹30,000 (branding only, no views/reach commitment) · 02 Growth 12 reels ₹50,000 (focus on views, reach, followers; growth commitment) · 03 Growth + Franchise 15 reels ₹70,000 (all of 02 + 2 franchise-focused reels per 3 months; growth commitment) · 'Payments made are non-refundable' · `/home/user/proposals/achija-gujarati-thal/`
 - 2026-12-28 · Porcious Tiles (tiles brand) · product/shoot-first · per month + GST: 01 Essential 8 reels ₹50,000 · 02 Growth 10 reels ₹60,000 · 03 Growth Plus 15 reels ₹80,000 (per reel falls, so it's shown) · growth commitment on 03 only · sample reel ideas removed at the user's request · no contact name given · `proposals/porcious-tiles/`
-- 2026-12-30 · Mr. Uttam Parekh (owner, Latest Salon + Latest Hair Academy) · personal branding, scripted, focused on the ACADEMY · 3 profiles: Uttam Parekh (primary, reels published here), Latest Salon and Deep Parekh (son) as supporting/collab profiles · per month + GST: 01 Essential 8 reels ₹60,000 · 02 Growth 10 reels ₹70,000 · 03 Growth Plus 13–15 reels ₹90,000 · growth commitment on 02 AND 03 (user correction), measured on Uttam's profile · separate content for the other profiles is out of scope · `proposals/uttam-parekh-latest-hair-academy/`
+- 2026-12-30 · Mr. Uttam Parekh (owner, Latest Salon + Latest Hair Academy) · personal branding, scripted, focused on the ACADEMY · 3 profiles: Uttam Parekh (primary, reels published here), Latest Salon and Deep Parekh (son) only FEATURED in content; NO Instagram collaborations (user decision: Dosti does not do collab posts across profiles) · per month + GST: 01 Essential 8 reels ₹60,000 · 02 Growth 10 reels ₹70,000 · 03 Growth Plus 13–15 reels ₹90,000 · growth commitment on 02 AND 03 (user correction), measured on Uttam's profile · separate content for the other profiles is out of scope · `proposals/uttam-parekh-latest-hair-academy/`
 
 ## Refund wording (user decision, Dec 2026)
 Use the plain line **"Payments made are non-refundable."** on the packages page and in the terms. It replaces the older wording, 'non-refundable once the engagement has commenced'.
 
 ## Three-package format (restaurants and product brands)
 Brand Presence (branding only, no reach/views commitment) / Growth (views, reach, followers + commitment) / Growth + Special focus (e.g. franchise reels + commitment). Show monthly price, 3-month total, a 'primary focus' row and a commitment row. Don't show per-reel cost if it rises with the bigger packages.
+
+## Collaborations (user decision, Dec 2026)
+Don't offer or mention Instagram collaboration posts across profiles. Reels are published only on the client's agreed profile.
 
 ## Email rules (user decisions, Dec 2026)
 - Give all email and WhatsApp drafts as plain text, with no code blocks, so they paste cleanly into Gmail.
